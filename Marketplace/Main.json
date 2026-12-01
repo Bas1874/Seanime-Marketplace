@@ -1956,18 +1956,18 @@
     "addedAt": "2026-06-18T21:57:00.083Z", "updatedAt": "2026-07-09T23:36:51.758Z"
   },
   {
-    "id": "livechart-schedule", "name": "LiveChart Schedule", "version": "0.8.1", "author": "Kaktus",
+    "id": "livechart-schedule", "name": "LiveChart Schedule", "version": "0.8.2", "author": "Kaktus",
     "description": "Overrides Seanime's schedule times using LiveChart's data, with a choice between Japanese broadcast and simulcast/dub schedules per anime or globally.",
     "type": "plugin", "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/Kaktusmann/seanime-extension/refs/heads/main/src/livechart-schedule/icon.ico",
     "manifestURI": "https://raw.githubusercontent.com/Kaktusmann/seanime-extension/refs/heads/main/src/livechart-schedule/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/Kaktusmann/seanime-extension/refs/heads/main/src/livechart-schedule/main.ts",
     "website": "", "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/468fb84e2271e15317988fc409afc65445800912ac8b66eda495045c5e7e76ef",
+    "permalink": "https://www.virustotal.com/gui/file/96f057e919c2e509fea796f75c303d4e1d3366912ca3b2cd29753cc6cd9dfcd0",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183394512048148"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 7, "threadId": "1525547132885401751",
-    "addedAt": "2026-07-11T16:59:39.775Z", "updatedAt": "2026-11-08T16:04:35.702Z"
+    "addedAt": "2026-07-11T16:59:39.775Z", "updatedAt": "2026-12-01T19:08:40.634Z"
   },
   {
     "id": "ln-discord-rpc", "name": "Light Novel Discord RPC", "version": "1.1.0", "author": "BTL-DARKER",
@@ -3910,6 +3910,20 @@
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1549761624804429824",
     "addedAt": "2026-09-16T12:39:24.532Z", "updatedAt": "2026-11-14T18:13:51.241Z"
+  },
+  {
+    "id": "zinmanga", "name": "ZinManga", "version": "1.0.0", "author": "Pal",
+    "description": "Search and read English manga from ZinManga.", "type": "manga-provider",
+    "language": "javascript", "lang": "en",
+    "icon": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/public/zinmanga.jpeg",
+    "manifestURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/src/manga/zinmanga/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/src/manga/zinmanga/provider.js",
+    "website": "https://www.zinmanga.net/", "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/03c4c250b68270c2dd2adacfce4f2db5a67dd1c79a07548afef86a79f813bba0",
+    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
+    "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
+    "lastWorkingVersion": "3.10.5", "stars": 0, "threadId": "1577353109045379082",
+    "addedAt": "2026-12-01T15:58:07.000Z", "updatedAt": "2026-12-01T19:06:05.659Z"
   },
   {
     "id": "zokoanime", "name": "ZokoAnime", "version": "1.0.0", "author": "Pal",
