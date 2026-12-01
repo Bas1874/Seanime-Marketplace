@@ -1076,11 +1076,11 @@
     "lastWorkingVersion": "3.9.1", "timestamp": 1783639380941, "hadWorkingTag": false
   },
   {
-    "id": "livechart-schedule", "version": "0.8.1",
+    "id": "livechart-schedule", "version": "0.8.2",
     "payloadURI": "https://raw.githubusercontent.com/Kaktusmann/seanime-extension/refs/heads/main/src/livechart-schedule/main.ts",
     "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/468fb84e2271e15317988fc409afc65445800912ac8b66eda495045c5e7e76ef",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1794153828854
+    "permalink": "https://www.virustotal.com/gui/file/96f057e919c2e509fea796f75c303d4e1d3366912ca3b2cd29753cc6cd9dfcd0",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796152120211
   },
   {
     "id": "ln-discord-rpc", "version": "1.1.0",
@@ -1989,6 +1989,13 @@
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/eb1245ebf120955818f505449a84b3314c172ed06cc83076791c2e551f4d5c49",
     "timestamp": 1771873277694
+  },
+  {
+    "id": "zinmanga", "version": "1.0.0",
+    "payloadURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/src/manga/zinmanga/provider.js",
+    "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/03c4c250b68270c2dd2adacfce4f2db5a67dd1c79a07548afef86a79f813bba0",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796151965659
   },
   {
     "id": "zokoanime", "version": "1.0.0",
