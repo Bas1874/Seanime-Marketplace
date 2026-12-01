@@ -3411,6 +3411,20 @@
     "updatedAt": "2026-08-31T11:56:57.153Z"
   },
   {
+    "id": "swarm", "name": "Swarm", "version": "1.0.0", "author": "Pal",
+    "description": "Search and read manga from Swarm.", "type": "manga-provider", "language": "javascript",
+    "lang": "multi",
+    "icon": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/public/swarm.png",
+    "manifestURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/src/manga/swarm/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/src/manga/swarm/provider.js",
+    "website": "", "flags": "0/60", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/e001abc73049dd93ee146f5dec43b2264b655ed48fd27b2be2aea8029af6fca9",
+    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
+    "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
+    "lastWorkingVersion": "3.10.5", "stars": 0, "threadId": "1577213606859374664",
+    "addedAt": "2026-12-01T06:43:47.087Z", "updatedAt": "2026-12-01T07:06:07.678Z"
+  },
+  {
     "id": "taiyo", "name": "Taiyo", "version": "1.0.2", "author": "Pal",
     "description": "Taiyo is a manga provider for Seanime", "type": "manga-provider", "language": "javascript",
     "lang": "pt",
