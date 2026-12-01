@@ -1760,6 +1760,13 @@
     "lastWorkingVersion": null, "timestamp": 1781440187291, "hadWorkingTag": false
   },
   {
+    "id": "swarm", "version": "1.0.0",
+    "payloadURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/src/manga/swarm/provider.js",
+    "flags": "0/60", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/e001abc73049dd93ee146f5dec43b2264b655ed48fd27b2be2aea8029af6fca9",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796108767678
+  },
+  {
     "id": "taiyo", "version": "1.0.2",
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/refs/heads/main/src/manga/taiyo/provider.js",
     "flags": "0/61", "flaggedBy": [],
