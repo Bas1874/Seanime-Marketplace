@@ -406,11 +406,11 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1795054449374
   },
   {
-    "id": "animetoast", "version": "1.0.1",
+    "id": "animetoast", "version": "1.0.2",
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/anime/animetoast/provider.js",
-    "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/2038eede87d10744a2ac68f3d76aa6e8d970464dfd759e39e5304049fc16a326",
-    "timestamp": 1776472247923, "hadWorkingTag": true, "lastWorkingVersion": "3.10.5"
+    "flags": "0/54", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/5228b95bdf6d2a9a8f46606e04797aba25928508b307a4ee6dbfd900bdab0079",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796324958773
   },
   {
     "id": "animetosho-new", "version": "2.5.3",
