@@ -1265,6 +1265,13 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1794334465353
   },
   {
+    "id": "mangatown", "version": "1.0.0",
+    "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/manga/mangatown/provider.js",
+    "flags": "0/60", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/4dfa71d2331ff7ad74e67699322eb08340801f618ed0fcd55275c04f787d89cf",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796339132822
+  },
+  {
     "id": "mangaunion", "version": "1.0.0",
     "payloadURI": "https://raw.githubusercontent.com/mohaisreal/seanime-ext/main/src/MangaUnion/main.ts",
     "flags": "0/61", "flaggedBy": [],
