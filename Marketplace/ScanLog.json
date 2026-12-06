@@ -483,6 +483,13 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1792794416220
   },
   {
+    "id": "AniToast", "version": "1.0.2",
+    "payloadURI": "https://raw.githubusercontent.com/meowmingo/AniToast/main/provider.ts", "flags": "0/61",
+    "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/7036b0b0f3c1e89819255f536fb25188a54d825e8ee7954d9110b6be95c6bd8a",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796583951822
+  },
+  {
     "id": "anitube", "version": "1.0.1",
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/anime/anitube/provider.ts",
     "flags": "0/60", "flaggedBy": [],
@@ -490,11 +497,11 @@
     "lastWorkingVersion": "3.10.4", "hadWorkingTag": false, "timestamp": 1794168375949
   },
   {
-    "id": "aniworld", "version": "1.2.0",
-    "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/anime/aniworld/provider.js",
-    "flags": "0/62", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/023ae561db52641d8afeba90366e243790e57c6d749de8b185188ec72778a92f",
-    "timestamp": 1771865304049, "hadWorkingTag": false
+    "id": "aniworld", "version": "1.2.1",
+    "payloadURI": "https://raw.githubusercontent.com/meowmingo/Aniworld/main/provider.ts", "flags": "0/61",
+    "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/789d15c453e54decd3a2389a7d8c8850d1d047b8b3cdc796601ad034d8329540",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796584013199
   },
   {
     "id": "anizone", "version": "1.0.1",
