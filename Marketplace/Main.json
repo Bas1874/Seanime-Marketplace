@@ -852,18 +852,18 @@
     "addedAt": "2025-10-22T16:26:58.031Z", "updatedAt": "2026-10-30T02:24:57.227Z"
   },
   {
-    "id": "aq-anikoto", "name": "Anikoto", "version": "1.4.15", "author": "aquaryuo",
+    "id": "aq-anikoto", "name": "Anikoto", "version": "1.4.16", "author": "aquaryuo",
     "description": "Only anikoto compatibility layer you'll ever need", "type": "onlinestream-provider",
     "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/anikoto/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/anikoto/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/anikoto/provider.ts",
-    "website": "https://anikototv.to", "flags": "0/55", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/ac23f28a6c54b0ad16b5e14e83dda7b432fe5ddafe6c5108b43e98aba9abebde",
+    "website": "https://anikototv.to", "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/d0459c23927b9cb1f836557b45aa5a64dc37ff1888b23183ca7be4a097192938",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124","1505937222891733062"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 4, "threadId": "1559282505683574975",
-    "addedAt": "2026-10-12T19:11:59.423Z", "updatedAt": "2026-11-12T22:20:44.242Z"
+    "addedAt": "2026-10-12T19:11:59.423Z", "updatedAt": "2026-12-06T15:06:47.629Z"
   },
   {
     "id": "aq-anizone", "name": "AniZone", "version": "1.1.45", "author": "aquaryuo",
@@ -894,18 +894,18 @@
     "addedAt": "2026-10-12T19:46:25.417Z", "updatedAt": "2026-11-09T22:17:08.251Z"
   },
   {
-    "id": "aq-mkissa", "name": "MKissa", "version": "0.1.4", "author": "aquaryuo",
+    "id": "aq-mkissa", "name": "MKissa", "version": "0.1.5", "author": "aquaryuo",
     "description": "Only mkissa compatibility layer you'll ever need", "type": "onlinestream-provider",
     "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/provider.ts",
-    "website": "https://mkissa.to", "flags": "0/59", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/8355fdc74d2e1273514cf5a6346061ac2e02fed220f168fc05b0a766fdea754c",
+    "website": "https://mkissa.to", "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/915434c600da63a8dafaf1dba0e414deeffd4c3b8ab96fb85e52cf4885b4585a",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1559345374219604079",
-    "addedAt": "2026-10-12T23:21:48.450Z", "updatedAt": "2026-11-09T22:17:08.251Z"
+    "addedAt": "2026-10-12T23:21:48.450Z", "updatedAt": "2026-12-06T15:06:47.629Z"
   },
   {
     "id": "archive-org", "name": "Internet Archive", "version": "1.0.0", "author": "Lampe332",
