@@ -511,11 +511,11 @@
     "timestamp": 1771866081063, "hadWorkingTag": false
   },
   {
-    "id": "aq-anikoto", "version": "1.4.15",
+    "id": "aq-anikoto", "version": "1.4.16",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/anikoto/provider.ts",
-    "flags": "0/55", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/ac23f28a6c54b0ad16b5e14e83dda7b432fe5ddafe6c5108b43e98aba9abebde",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1794521797244
+    "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/d0459c23927b9cb1f836557b45aa5a64dc37ff1888b23183ca7be4a097192938",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796569607356
   },
   {
     "id": "aq-animepahe", "version": "0.2.44",
@@ -560,11 +560,11 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1794262179713
   },
   {
-    "id": "aq-mkissa", "version": "0.1.4",
+    "id": "aq-mkissa", "version": "0.1.5",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/provider.ts",
-    "flags": "0/59", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/8355fdc74d2e1273514cf5a6346061ac2e02fed220f168fc05b0a766fdea754c",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1794262333852
+    "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/915434c600da63a8dafaf1dba0e414deeffd4c3b8ab96fb85e52cf4885b4585a",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796569561067
   },
   {
     "id": "aq-seatags", "version": "1.7.25",
