@@ -820,7 +820,7 @@
     "permalink": "https://www.virustotal.com/gui/file/7036b0b0f3c1e89819255f536fb25188a54d825e8ee7954d9110b6be95c6bd8a",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1505937222891733062","1359183147123867881","1359183296591823124","1360636715643179231"],
-    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1579204928537370674",
+    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 2, "threadId": "1579204928537370674",
     "addedAt": "2026-12-06T18:36:35.172Z", "updatedAt": "2026-12-06T19:05:51.822Z"
   },
   {
@@ -847,7 +847,7 @@
     "permalink": "https://www.virustotal.com/gui/file/ed831ec82a551bfd548d980f40eeea62db31aa5388b5967cfe3bdbb8df248528",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1505937222891733062","1359183147123867881","1359183296591823124","1360636715643179231"],
-    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1579175525228875857",
+    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 2, "threadId": "1579175525228875857",
     "addedAt": "2026-12-06T16:39:44.877Z", "updatedAt": "2026-12-07T07:08:05.404Z"
   },
   {
@@ -892,18 +892,18 @@
     "addedAt": "2026-10-12T19:28:55.479Z", "updatedAt": "2026-11-12T22:20:44.242Z"
   },
   {
-    "id": "aq-kickassanime", "name": "KickAssAnime", "version": "0.1.5", "author": "aquaryuo",
+    "id": "aq-kickassanime", "name": "KickAssAnime", "version": "0.1.6", "author": "aquaryuo",
     "description": "Only kickassanime compatibility layer you'll ever need. Dub streams carry both audio tracks — pick English in the player's audio menu once and Seanime remembers it for that series.",
     "type": "onlinestream-provider", "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/provider.ts",
     "website": "https://kaa.lt", "flags": "0/60", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/8c7f9f447e4d287bfe0d88c1193e12c852a8b52b0aedabeb5be96a1779a411cb",
+    "permalink": "https://www.virustotal.com/gui/file/873375a95c3b3b6f1135650abe03bd927e0a55dc897374258b7872811194f977",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 4, "threadId": "1559291171090595861",
-    "addedAt": "2026-10-12T19:46:25.417Z", "updatedAt": "2026-11-09T22:17:08.251Z"
+    "addedAt": "2026-10-12T19:46:25.417Z", "updatedAt": "2026-12-07T15:08:46.315Z"
   },
   {
     "id": "aq-mkissa", "name": "MKissa", "version": "0.1.5", "author": "aquaryuo",
@@ -2444,6 +2444,20 @@
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.8.7", "stars": 0, "threadId": "1516274030238498996",
     "addedAt": "2026-06-16T02:51:39.818Z", "updatedAt": "2026-08-01T04:58:18.046Z"
+  },
+  {
+    "id": "manhuaplus", "name": "ManhuaPlus", "version": "1.0.0", "author": "Pal",
+    "description": "ManhuaPlus manga provider for Seanime", "type": "manga-provider", "language": "javascript",
+    "lang": "en",
+    "icon": "https://raw.githubusercontent.com/pal-droid/seanime-providers/refs/heads/main/public/manhuaplus.png",
+    "manifestURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/manga/manhuaplus/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/manga/manhuaplus/provider.js",
+    "website": "", "flags": "0/58", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/bb9863043bd610728da068ac7a0880d818ea49105a34ac0125584ea8009f6c0f",
+    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
+    "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
+    "lastWorkingVersion": "3.10.5", "stars": 0, "threadId": "1579499695305265222",
+    "addedAt": "2026-12-07T14:07:53.046Z", "updatedAt": "2026-12-07T15:07:59.759Z"
   },
   {
     "id": "Marketplace-Plus", "name": "Marketplace+", "version": "1.2.2", "author": "bas1874",
