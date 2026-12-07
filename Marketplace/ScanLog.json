@@ -560,11 +560,11 @@
     "lastWorkingVersion": "3.10.3", "hadWorkingTag": true, "timestamp": 1790435499561
   },
   {
-    "id": "aq-kickassanime", "version": "0.1.5",
+    "id": "aq-kickassanime", "version": "0.1.6",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/provider.ts",
     "flags": "0/60", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/8c7f9f447e4d287bfe0d88c1193e12c852a8b52b0aedabeb5be96a1779a411cb",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1794262179713
+    "permalink": "https://www.virustotal.com/gui/file/873375a95c3b3b6f1135650abe03bd927e0a55dc897374258b7872811194f977",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796656126037
   },
   {
     "id": "aq-mkissa", "version": "0.1.5",
@@ -1319,6 +1319,13 @@
     "flags": "0/60", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/66ebce6f0dcea72645338a4c91111b7a9db4bd833efe66a92ae1c8c7b6d0a019",
     "lastWorkingVersion": "3.8.7", "hadWorkingTag": false, "timestamp": 1785560129170
+  },
+  {
+    "id": "manhuaplus", "version": "1.0.0",
+    "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/manga/manhuaplus/provider.js",
+    "flags": "0/58", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/bb9863043bd610728da068ac7a0880d818ea49105a34ac0125584ea8009f6c0f",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796656079759
   },
   {
     "id": "manhwaweb", "version": "1.0.1",
