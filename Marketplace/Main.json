@@ -838,17 +838,17 @@
     "addedAt": "2026-01-15T18:39:35.847Z", "updatedAt": "2026-11-08T20:07:17.639Z"
   },
   {
-    "id": "aniworld", "name": "AniWorld", "version": "1.2.1", "author": "Meo",
+    "id": "aniworld", "name": "AniWorld", "version": "1.2.2", "author": "Meo",
     "description": "AniWorld is an online streaming provider for German subs and dubs.",
     "type": "onlinestream-provider", "language": "typescript", "lang": "de", "icon": "",
     "manifestURI": "https://raw.githubusercontent.com/meowmingo/Aniworld/main/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/meowmingo/Aniworld/main/provider.ts", "website": "",
-    "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/789d15c453e54decd3a2389a7d8c8850d1d047b8b3cdc796601ad034d8329540",
+    "flags": "0/59", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/ed831ec82a551bfd548d980f40eeea62db31aa5388b5967cfe3bdbb8df248528",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1505937222891733062","1359183147123867881","1359183296591823124","1360636715643179231"],
     "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1579175525228875857",
-    "addedAt": "2026-12-06T16:39:44.877Z", "updatedAt": "2026-12-06T19:06:53.199Z"
+    "addedAt": "2026-12-06T16:39:44.877Z", "updatedAt": "2026-12-07T07:08:05.404Z"
   },
   {
     "id": "anizone", "name": "AniZone", "version": "1.0.1", "author": "jabifx",
