@@ -820,7 +820,7 @@
     "permalink": "https://www.virustotal.com/gui/file/7036b0b0f3c1e89819255f536fb25188a54d825e8ee7954d9110b6be95c6bd8a",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1505937222891733062","1359183147123867881","1359183296591823124","1360636715643179231"],
-    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 2, "threadId": "1579204928537370674",
+    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 3, "threadId": "1579204928537370674",
     "addedAt": "2026-12-06T18:36:35.172Z", "updatedAt": "2026-12-06T19:05:51.822Z"
   },
   {
@@ -847,7 +847,7 @@
     "permalink": "https://www.virustotal.com/gui/file/ed831ec82a551bfd548d980f40eeea62db31aa5388b5967cfe3bdbb8df248528",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1505937222891733062","1359183147123867881","1359183296591823124","1360636715643179231"],
-    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 2, "threadId": "1579175525228875857",
+    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 3, "threadId": "1579175525228875857",
     "addedAt": "2026-12-06T16:39:44.877Z", "updatedAt": "2026-12-07T07:08:05.404Z"
   },
   {
