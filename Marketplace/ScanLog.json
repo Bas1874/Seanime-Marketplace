@@ -1523,6 +1523,13 @@
     "lastWorkingVersion": null, "hadWorkingTag": false, "timestamp": 1787788570774
   },
   {
+    "id": "oriyami", "version": "1.0.0",
+    "payloadURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/src/manga/oriyami/provider.js",
+    "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/fad97acd25406b08ed4cb3a9eddb3cd295647c151997bc2122d3d5dd65c7d424",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796844094298
+  },
+  {
     "id": "picked-for-you", "version": "1.2.0",
     "payloadURI": "https://raw.githubusercontent.com/kRYstall9/Picked-For-You/refs/heads/main/src/provider.ts",
     "flags": "0/62", "flaggedBy": [],
