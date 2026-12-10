@@ -2456,7 +2456,7 @@
     "permalink": "https://www.virustotal.com/gui/file/bb9863043bd610728da068ac7a0880d818ea49105a34ac0125584ea8009f6c0f",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
-    "lastWorkingVersion": "3.10.5", "stars": 0, "threadId": "1579499695305265222",
+    "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1579499695305265222",
     "addedAt": "2026-12-07T14:07:53.046Z", "updatedAt": "2026-12-07T15:07:59.759Z"
   },
   {
