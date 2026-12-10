@@ -2090,18 +2090,18 @@
     "addedAt": "2026-10-30T21:53:03.984Z", "updatedAt": "2026-10-30T22:26:32.816Z"
   },
   {
-    "id": "manga-source-updates", "name": "Manga Source Updates", "version": "1.9.0", "author": "Carloss616",
+    "id": "manga-source-updates", "name": "Manga Source Updates", "version": "1.9.1", "author": "Carloss616",
     "description": "Refresh a manga's chapters across providers and list the sources that have new chapters.",
     "type": "plugin", "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/Carloss616/seanime-extensions/main/src/plugins/manga-source-updates/assets/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/Carloss616/seanime-extensions/main/src/plugins/manga-source-updates/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/Carloss616/seanime-extensions/main/src/plugins/manga-source-updates/code.js",
-    "website": "https://github.com/Carloss616/seanime-extensions", "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/ade80f3ddcd282aca080b7ade4e322971ef67e47da883bff2553b2bf6b66fdb8",
+    "website": "https://github.com/Carloss616/seanime-extensions", "flags": "0/62", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/aa626184c35f4369962640a94a02ad54f5bdd9b401f2413bf7e0d1c4176cc7f8",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183211099459916","1359183394512048148"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 5, "threadId": "1526465762573680720",
-    "addedAt": "2026-07-14T05:49:58.160Z", "updatedAt": "2026-11-28T10:14:51.381Z"
+    "addedAt": "2026-07-14T05:49:58.160Z", "updatedAt": "2026-12-10T07:23:45.924Z"
   },
   {
     "id": "mangabaka", "name": "MangaBaka", "version": "1.0.1", "author": "jabifx",
@@ -2391,18 +2391,18 @@
     "addedAt": "2026-05-27T22:31:06.106Z", "updatedAt": "2026-07-03T13:57:01.706Z"
   },
   {
-    "id": "mangaupdates-sync", "name": "MangaUpdates Sync", "version": "1.2.3", "author": "Carloss616",
+    "id": "mangaupdates-sync", "name": "MangaUpdates Sync", "version": "1.2.4", "author": "Carloss616",
     "description": "Syncs your manga reading progress with MangaUpdates whenever you mark a chapter in seanime.",
     "type": "plugin", "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/Carloss616/seanime-extensions/main/src/plugins/mangaupdates-sync/assets/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/Carloss616/seanime-extensions/main/src/plugins/mangaupdates-sync/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/Carloss616/seanime-extensions/main/src/plugins/mangaupdates-sync/code.js",
-    "website": "https://www.mangaupdates.com/", "flags": "0/60", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/a1a39cb605ad66be1bc0670e80bbbdc7bf4189d5e442fff0c1155d219ef90a0b",
+    "website": "https://www.mangaupdates.com/", "flags": "0/62", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/9f1307f9b18101bc0e86aef3fa1eb7547fbcb5425ac9a21a37b0e1dbb770c7ef",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1505936178292064266","1359183211099459916","1359183394512048148","1360636715643179231"],
     "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 3, "threadId": "1509327418685395095",
-    "addedAt": "2026-05-27T22:48:18.562Z", "updatedAt": "2026-07-14T07:09:00.353Z"
+    "addedAt": "2026-05-27T22:48:18.562Z", "updatedAt": "2026-12-10T07:23:45.924Z"
   },
   {
     "id": "mangaworld", "name": "MangaWorld", "version": "1.0.3", "author": "kRYstall9",
