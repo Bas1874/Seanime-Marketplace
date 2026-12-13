@@ -567,11 +567,11 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796656126037
   },
   {
-    "id": "aq-mkissa", "version": "0.1.5",
+    "id": "aq-mkissa", "version": "0.1.6",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/provider.ts",
     "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/915434c600da63a8dafaf1dba0e414deeffd4c3b8ab96fb85e52cf4885b4585a",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796569561067
+    "permalink": "https://www.virustotal.com/gui/file/d5916c493c24438503eb8d258cf4445cceb407721e25985d43cc34de66c62b87",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797204102899
   },
   {
     "id": "aq-seatags", "version": "1.7.25",
