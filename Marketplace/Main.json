@@ -906,18 +906,18 @@
     "addedAt": "2026-10-12T19:46:25.417Z", "updatedAt": "2026-12-07T15:08:46.315Z"
   },
   {
-    "id": "aq-mkissa", "name": "MKissa", "version": "0.1.5", "author": "aquaryuo",
+    "id": "aq-mkissa", "name": "MKissa", "version": "0.1.6", "author": "aquaryuo",
     "description": "Only mkissa compatibility layer you'll ever need", "type": "onlinestream-provider",
     "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/provider.ts",
     "website": "https://mkissa.to", "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/915434c600da63a8dafaf1dba0e414deeffd4c3b8ab96fb85e52cf4885b4585a",
+    "permalink": "https://www.virustotal.com/gui/file/d5916c493c24438503eb8d258cf4445cceb407721e25985d43cc34de66c62b87",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1559345374219604079",
-    "addedAt": "2026-10-12T23:21:48.450Z", "updatedAt": "2026-12-06T15:06:47.629Z"
+    "addedAt": "2026-10-12T23:21:48.450Z", "updatedAt": "2026-12-13T23:21:43.131Z"
   },
   {
     "id": "archive-org", "name": "Internet Archive", "version": "1.0.0", "author": "Lampe332",
