@@ -3267,18 +3267,18 @@
     "addedAt": "2025-08-06T22:42:53.011Z", "updatedAt": "2026-07-03T13:57:01.706Z"
   },
   {
-    "id": "shikimorisync", "name": "ShikimoriSync", "version": "2.0.1", "author": "nnotwen",
+    "id": "shikimorisync", "name": "ShikimoriSync", "version": "2.0.2", "author": "nnotwen",
     "description": "Автоматически синхронизировать прогресс с Shikimori.one", "type": "plugin",
     "language": "typescript", "lang": "ru",
     "icon": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/ShikimoriSync/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/ShikimoriSync/shikimorisync.json",
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/ShikimoriSync/provider.ts",
-    "website": "https://github.com/nnotwen/n-seanime-extensions", "flags": "0/60", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/75c201cd25e1672ba1303d86bbce4edf66ab6e104cd5bf000108ddcf4fad2869",
+    "website": "https://github.com/nnotwen/n-seanime-extensions", "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/766ab1a59097a32f98a85dea9b3e31acc8ccba2b2843db2d3e9fa8389b378657",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1505936178292064266","1359183211099459916","1359183394512048148"],
     "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1443847613899210853",
-    "addedAt": "2025-11-28T06:14:56.545Z", "updatedAt": "2026-10-25T02:28:54.309Z"
+    "addedAt": "2025-11-28T06:14:56.545Z", "updatedAt": "2026-12-14T15:24:22.039Z"
   },
   {
     "id": "shiro", "name": "Shiro", "version": "1.1.2", "author": "Pal",
@@ -3763,18 +3763,18 @@
     "addedAt": "2025-12-17T17:29:34.182Z", "updatedAt": "2026-07-03T13:57:01.706Z"
   },
   {
-    "id": "vault", "name": "Vault", "version": "2.0.1", "author": "nnotwen",
+    "id": "vault", "name": "Vault", "version": "2.0.2", "author": "nnotwen",
     "description": "Create, Edit, and View your personal curated lists.", "type": "plugin", "language": "typescript",
     "lang": "en",
     "icon": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/Vault/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/Vault/vault.json",
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/Vault/provider.ts",
     "website": "https://github.com/nnotwen/n-seanime-extensions", "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/5ec9b323d9b66255f4c810492a179bb7e988c0fe49d2931e8c39f5acc885b7f4",
+    "permalink": "https://www.virustotal.com/gui/file/e16aa8b0fe40fd85ddb62f93a4ecf77d1db00a4186555b91c95aac4caf26f398",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183394512048148"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 3, "threadId": "1443700822121648168",
-    "addedAt": "2025-11-27T20:31:38.658Z", "updatedAt": "2026-10-20T18:25:58.325Z"
+    "addedAt": "2025-11-27T20:31:38.658Z", "updatedAt": "2026-12-14T15:24:22.039Z"
   },
   {
     "id": "vidsrc", "name": "VidSrc", "version": "1.0.6", "author": "aor-rex",
