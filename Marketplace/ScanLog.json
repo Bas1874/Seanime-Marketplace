@@ -434,11 +434,11 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1795011258992
   },
   {
-    "id": "AnimeUnity", "version": "1.1.3",
+    "id": "AnimeUnity", "version": "2.1.3",
     "payloadURI": "https://raw.githubusercontent.com/kRYstall9/Seanime-streaming-providers/refs/heads/main/src/AnimeUnity/provider.ts",
-    "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/54a3fc874ec355556fdbd21d63ec31b63b8fd6c169c8a401fa1ac42e709a3dcf",
-    "timestamp": 1778694649545, "hadWorkingTag": false
+    "flags": "0/60", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/bc506d36ec0451ffc9a7a01b84d31cfee9fd098a9597c60babdd534f335ae4e7",
+    "lastWorkingVersion": null, "hadWorkingTag": false, "timestamp": 1797290626740
   },
   {
     "id": "animeunitymirror", "version": "1.1.0",
@@ -865,6 +865,13 @@
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/445af6333a09b4c7bc2e72d1284745d7521c825fca7d46b1a0cbeddb06084675",
     "timestamp": 1771873431222, "hadWorkingTag": true, "lastWorkingVersion": "3.10.5"
+  },
+  {
+    "id": "eporner-online-streaming", "version": "1.0.3",
+    "payloadURI": "https://raw.githubusercontent.com/kiraitachi/seanime-extension/refs/heads/main/online-streaming/eporner/payload.ts",
+    "flags": "0/59", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/18cf386d6c13a7a7fbcc17a654c32a25e082fae871860dc467860e8b4eb4f5ec",
+    "lastWorkingVersion": null, "hadWorkingTag": false, "timestamp": 1797290550175
   },
   {
     "id": "ext", "version": "1.4.1",
