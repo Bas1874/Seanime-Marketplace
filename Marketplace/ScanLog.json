@@ -1718,11 +1718,11 @@
     "lastWorkingVersion": "3.10.4", "hadWorkingTag": true, "timestamp": 1790334606472
   },
   {
-    "id": "shikimorisync", "version": "2.0.1",
+    "id": "shikimorisync", "version": "2.0.2",
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/ShikimoriSync/provider.ts",
-    "flags": "0/60", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/75c201cd25e1672ba1303d86bbce4edf66ab6e104cd5bf000108ddcf4fad2869",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1792895334041
+    "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/766ab1a59097a32f98a85dea9b3e31acc8ccba2b2843db2d3e9fa8389b378657",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797261861798
   },
   {
     "id": "shiro", "version": "1.1.2",
@@ -1935,11 +1935,11 @@
     "timestamp": 1771865660365, "hadWorkingTag": true, "lastWorkingVersion": "3.10.5"
   },
   {
-    "id": "vault", "version": "2.0.1",
+    "id": "vault", "version": "2.0.2",
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/Vault/provider.ts",
     "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/5ec9b323d9b66255f4c810492a179bb7e988c0fe49d2931e8c39f5acc885b7f4",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1792520758073
+    "permalink": "https://www.virustotal.com/gui/file/e16aa8b0fe40fd85ddb62f93a4ecf77d1db00a4186555b91c95aac4caf26f398",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797261769478
   },
   {
     "id": "vidsrc", "version": "1.0.6",
