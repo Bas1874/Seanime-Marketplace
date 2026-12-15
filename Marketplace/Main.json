@@ -482,18 +482,18 @@
     "addedAt": "2026-05-29T18:39:07.673Z", "updatedAt": "2026-10-29T14:24:57.837Z"
   },
   {
-    "id": "animesamamanga", "name": "AnimeSama (Manga)", "version": "2.2.0", "author": "pal & Rafou376",
+    "id": "animesamamanga", "name": "AnimeSama (Manga)", "version": "2.2.1", "author": "pal & Rafou376",
     "description": "AnimeSama is a manga provider for Seanime", "type": "manga-provider", "language": "javascript",
     "lang": "fr",
     "icon": "https://raw.githubusercontent.com/pal-droid/seanime-providers/refs/heads/main/public/animesama.png",
     "manifestURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/refs/heads/main/src/manga/animesama/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/refs/heads/main/src/manga/animesama/provider.js",
-    "website": "", "flags": "0/58", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/b7777f79460e38549a76de52911b6bd05dc4e05df797bc96de6a0b88e2164d34",
+    "website": "", "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/faffb58ab783f48fb6fb6792d7d9b1c88beaccafb8a3e901b8c7f34aec1712b1",
     "workingTag": false, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.9.1", "stars": 4, "threadId": "1484987717359112353",
-    "addedAt": "2026-03-21T18:51:01.556Z", "updatedAt": "2026-10-23T18:29:15.948Z"
+    "addedAt": "2026-03-21T18:51:01.556Z", "updatedAt": "2026-12-15T11:23:50.668Z"
   },
   {
     "id": "animesaturn", "name": "AnimeSaturn", "version": "1.0.3", "author": "kRYstall9",
@@ -1497,7 +1497,7 @@
     "permalink": "https://www.virustotal.com/gui/file/18cf386d6c13a7a7fbcc17a654c32a25e082fae871860dc467860e8b4eb4f5ec",
     "workingTag": false, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1561358697974997147","1359183296591823124"], "scannedOnVersion": "3.10.5", "lastWorkingVersion": null,
-    "stars": 0, "threadId": "1582127023411822785", "addedAt": "2026-12-14T20:07:56.880Z",
+    "stars": 1, "threadId": "1582127023411822785", "addedAt": "2026-12-14T20:07:56.880Z",
     "updatedAt": "2026-12-14T23:22:30.175Z"
   },
   {
@@ -1695,6 +1695,19 @@
     "tags": ["1359183147123867881","1359183296591823124","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.3", "stars": 4, "threadId": "1499541991435014249",
     "addedAt": "2026-04-30T22:44:30.901Z", "updatedAt": "2026-08-31T11:56:57.153Z"
+  },
+  {
+    "id": "hentaila-online-streaming", "name": "ES | Hentaila (18+)", "version": "1.0.13", "author": "kiraitachi",
+    "description": "Streams the Hentaila.io catalog (Spanish) inside Seanime: search, episode lists and video extraction.",
+    "type": "onlinestream-provider", "language": "typescript", "lang": "es", "icon": "",
+    "manifestURI": "https://raw.githubusercontent.com/kiraitachi/seanime-extension/refs/heads/main/online-streaming/hentaila/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/kiraitachi/seanime-extension/refs/heads/main/online-streaming/hentaila/payload.ts",
+    "website": "https://hentaila.io", "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/b306213efd6719470f64944ff0091230cec00839ec20ab84b8d9cab3968afd92",
+    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
+    "tags": ["1561358697974997147","1359183296591823124","1505937222891733062"], "scannedOnVersion": "3.10.5",
+    "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1582354872806674502",
+    "addedAt": "2026-12-15T11:13:20.409Z", "updatedAt": "2026-12-15T11:21:47.049Z"
   },
   {
     "id": "hentaisaturn", "name": "HentaiSaturn", "version": "1.1.1", "author": "Pal",
