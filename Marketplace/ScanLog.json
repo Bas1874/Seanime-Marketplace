@@ -993,11 +993,11 @@
     "timestamp": 1771866877055, "hadWorkingTag": false
   },
   {
-    "id": "jkanime", "version": "1.0.2",
+    "id": "jkanime", "version": "1.0.3",
     "payloadURI": "https://raw.githubusercontent.com/mohaisreal/seanime-ext/main/src/JkAnime/main.ts",
-    "flags": "0/58", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/0b1ff59e2866f74a9de835d1617fe645ec84d2595d06a7ac70f036e8b72a1213",
-    "lastWorkingVersion": "3.9.1", "hadWorkingTag": false, "timestamp": 1791583391478
+    "flags": "0/57", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/6ddbab1ea02e19cd46daacfdb97e70ea8584fe243efd9c10b47871092d500c32",
+    "lastWorkingVersion": "3.9.1", "hadWorkingTag": false, "timestamp": 1797434645037
   },
   {
     "id": "jkanimedev", "version": "1.0.1",
