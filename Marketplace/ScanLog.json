@@ -301,11 +301,11 @@
     "timestamp": 1776965711216, "hadWorkingTag": false
   },
   {
-    "id": "animegg", "version": "1.0.1",
+    "id": "animegg", "version": "1.1.1",
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/anime/animegg/provider.js",
     "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/ce22db09a72d81908fc14f35b271491bd7045020009af23863aec79f029e4127",
-    "lastWorkingVersion": "3.8.7", "timestamp": 1781613145012, "hadWorkingTag": false
+    "permalink": "https://www.virustotal.com/gui/file/365959d6bfa0b4b0b409ef517cb940c410d59c67fa2e016cfd4d2c5772db4adc",
+    "lastWorkingVersion": "3.8.7", "hadWorkingTag": false, "timestamp": 1797448890764
   },
   {
     "id": "animeheaven", "version": "1.1.6",
@@ -1167,11 +1167,11 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1793413501555
   },
   {
-    "id": "manga-source-updates", "version": "1.9.2",
+    "id": "manga-source-updates", "version": "1.9.4",
     "payloadURI": "https://raw.githubusercontent.com/Carloss616/seanime-extensions/main/src/plugins/manga-source-updates/code.js",
     "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/eb4159c7a40335feb81946d40b5bd7f412b8f7867beeea7b171fcdd82c534f81",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797391290467
+    "permalink": "https://www.virustotal.com/gui/file/00951b517aa9409fc3bf9dce2a67d46b6e232ba6c856361479211b69ce307c89",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797448937512
   },
   {
     "id": "mangabaka", "version": "1.0.1",
