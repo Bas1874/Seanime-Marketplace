@@ -1167,11 +1167,11 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1793413501555
   },
   {
-    "id": "manga-source-updates", "version": "1.9.1",
+    "id": "manga-source-updates", "version": "1.9.2",
     "payloadURI": "https://raw.githubusercontent.com/Carloss616/seanime-extensions/main/src/plugins/manga-source-updates/code.js",
-    "flags": "0/62", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/aa626184c35f4369962640a94a02ad54f5bdd9b401f2413bf7e0d1c4176cc7f8",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796887425675
+    "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/eb4159c7a40335feb81946d40b5bd7f412b8f7867beeea7b171fcdd82c534f81",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797391290467
   },
   {
     "id": "mangabaka", "version": "1.0.1",
