@@ -824,18 +824,18 @@
     "addedAt": "2026-12-06T18:36:35.172Z", "updatedAt": "2026-12-06T19:05:51.822Z"
   },
   {
-    "id": "anitube", "name": "AniTube", "version": "1.0.1", "author": "Pal",
+    "id": "anitube", "name": "AniTube", "version": "1.1.1", "author": "Pal",
     "description": "AniTube is an online streaming provider for portugese subs.", "type": "onlinestream-provider",
     "language": "typescript", "lang": "pt",
     "icon": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/public/anitube.png",
     "manifestURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/anime/anitube/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/anime/anitube/provider.ts",
-    "website": "", "flags": "0/60", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/1e93deb98b8d67c3c0a837b0fcb79ad9a9be0ab760e8598c1f7446e75cb2b56e",
-    "workingTag": false, "brokenTag": true, "deprecatedTag": false,
+    "website": "", "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/bc436434cf7029318caa5ab0c888670f680078ffdd20c23d8b9df51a11a03a14",
+    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124","1360636715643179231"], "scannedOnVersion": "3.10.5",
-    "lastWorkingVersion": "3.10.4", "stars": 2, "threadId": "1461429630023242005",
-    "addedAt": "2026-01-15T18:39:35.847Z", "updatedAt": "2026-11-08T20:07:17.639Z"
+    "lastWorkingVersion": "3.10.5", "stars": 2, "threadId": "1461429630023242005",
+    "addedAt": "2026-01-15T18:39:35.847Z", "updatedAt": "2026-12-18T19:23:50.114Z"
   },
   {
     "id": "aniworld", "name": "AniWorld", "version": "1.2.2", "author": "Meo",
@@ -1363,7 +1363,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/manga/mangafire/provider.ts",
     "website": "https://mangafire.to/", "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/498826c0531a4079ed5a26d601e966c8cc0db0eaf95e28a1e8e255a05f7e61dd",
-    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
+    "workingTag": false, "brokenTag": true, "deprecatedTag": false,
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 7, "threadId": "1535551888580280470",
     "addedAt": "2026-08-08T07:34:59.412Z", "updatedAt": "2026-11-04T20:09:21.360Z"
