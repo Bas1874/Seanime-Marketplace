@@ -490,11 +490,11 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796583951822
   },
   {
-    "id": "anitube", "version": "1.0.1",
+    "id": "anitube", "version": "1.1.1",
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/anime/anitube/provider.ts",
-    "flags": "0/60", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/1e93deb98b8d67c3c0a837b0fcb79ad9a9be0ab760e8598c1f7446e75cb2b56e",
-    "lastWorkingVersion": "3.10.4", "hadWorkingTag": false, "timestamp": 1794168375949
+    "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/bc436434cf7029318caa5ab0c888670f680078ffdd20c23d8b9df51a11a03a14",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797621829856
   },
   {
     "id": "aniworld", "version": "1.2.2",
@@ -802,7 +802,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/manga/mangafire/provider.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/498826c0531a4079ed5a26d601e966c8cc0db0eaf95e28a1e8e255a05f7e61dd",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1790104144766
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": false, "timestamp": 1790104144766
   },
   {
     "id": "discord-rich-presence", "version": "0.5.0",
