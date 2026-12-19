@@ -315,6 +315,13 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1793851508482
   },
   {
+    "id": "animeindo", "version": "1.0.0",
+    "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/anime/animeindo/provider.js",
+    "flags": "0/55", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/4e6148f2c1e141055a7c1ef8845efa0e32fb019459c1ee470e12a6fcd5b58d3f",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797722690240
+  },
+  {
     "id": "animekai", "version": "1.2.1",
     "payloadURI": "https://raw.githubusercontent.com/kRYstall9/Seanime-streaming-providers/refs/heads/main/src/AnimeKai/provider.ts",
     "flags": "0/60", "flaggedBy": [],
