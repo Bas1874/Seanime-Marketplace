@@ -454,6 +454,20 @@
     "addedAt": "2025-11-24T17:21:08.276Z", "updatedAt": "2026-11-04T20:09:21.360Z"
   },
   {
+    "id": "animeindo", "name": "AnimeIndo", "version": "1.0.0", "author": "Pal",
+    "description": "AnimeIndo is an Indonesian online anime streaming provider.", "type": "onlinestream-provider",
+    "language": "javascript", "lang": "id",
+    "icon": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/public/animeindo.png",
+    "manifestURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/anime/animeindo/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/anime/animeindo/provider.js",
+    "website": "", "flags": "0/55", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/4e6148f2c1e141055a7c1ef8845efa0e32fb019459c1ee470e12a6fcd5b58d3f",
+    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
+    "tags": ["1505936860441083904","1359183147123867881","1359183296591823124","1360636715643179231"],
+    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 0, "threadId": "1583950407791808772",
+    "addedAt": "2026-12-19T20:53:25.593Z", "updatedAt": "2026-12-19T23:24:50.240Z"
+  },
+  {
     "id": "animenexus", "name": "Anime Nexus", "version": "0.5.1", "author": "DefnoJae",
     "description": "Anime Nexus provider using a local live stream resolver.", "type": "onlinestream-provider",
     "language": "typescript", "lang": "multi",
@@ -3410,7 +3424,7 @@
     "manifestURI": "https://raw.githubusercontent.com/Thekingcrusher/seanime-plugins/refs/heads/main/skip-data-manager/manifest.json",
     "payloadURI": "", "website": "", "flags": "Unscanned", "flaggedBy": [], "permalink": "", "workingTag": true,
     "brokenTag": false, "deprecatedTag": false, "tags": ["1359183147123867881","1359183394512048148"],
-    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 11, "threadId": "1497940442493485127",
+    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 12, "threadId": "1497940442493485127",
     "addedAt": "2026-04-26T12:40:31.878Z", "updatedAt": "2026-12-17T11:21:00.567Z"
   },
   {
