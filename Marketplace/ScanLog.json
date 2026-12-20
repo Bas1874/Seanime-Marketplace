@@ -567,11 +567,11 @@
     "lastWorkingVersion": "3.10.3", "hadWorkingTag": true, "timestamp": 1790435499561
   },
   {
-    "id": "aq-kickassanime", "version": "0.1.6",
+    "id": "aq-kickassanime", "version": "0.1.7",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/provider.ts",
     "flags": "0/60", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/873375a95c3b3b6f1135650abe03bd927e0a55dc897374258b7872811194f977",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796656126037
+    "permalink": "https://www.virustotal.com/gui/file/0110eb9c0e6c1d9b6714528feef7113b7c91251b1e73ce25698ec212528f071d",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797751302521
   },
   {
     "id": "aq-mkissa", "version": "0.1.6",
