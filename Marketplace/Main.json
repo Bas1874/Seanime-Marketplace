@@ -906,18 +906,18 @@
     "addedAt": "2026-10-12T19:28:55.479Z", "updatedAt": "2026-11-12T22:20:44.242Z"
   },
   {
-    "id": "aq-kickassanime", "name": "KickAssAnime", "version": "0.1.6", "author": "aquaryuo",
+    "id": "aq-kickassanime", "name": "KickAssAnime", "version": "0.1.7", "author": "aquaryuo",
     "description": "Only kickassanime compatibility layer you'll ever need. Dub streams carry both audio tracks — pick English in the player's audio menu once and Seanime remembers it for that series.",
     "type": "onlinestream-provider", "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/provider.ts",
-    "website": "https://kaa.lt", "flags": "0/60", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/873375a95c3b3b6f1135650abe03bd927e0a55dc897374258b7872811194f977",
+    "website": "https://kaa.al", "flags": "0/60", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/0110eb9c0e6c1d9b6714528feef7113b7c91251b1e73ce25698ec212528f071d",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 4, "threadId": "1559291171090595861",
-    "addedAt": "2026-10-12T19:46:25.417Z", "updatedAt": "2026-12-07T15:08:46.315Z"
+    "addedAt": "2026-10-12T19:46:25.417Z", "updatedAt": "2026-12-20T07:21:42.755Z"
   },
   {
     "id": "aq-mkissa", "name": "MKissa", "version": "0.1.6", "author": "aquaryuo",
