@@ -504,11 +504,11 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797621829856
   },
   {
-    "id": "aniworld", "version": "1.2.2",
-    "payloadURI": "https://raw.githubusercontent.com/meowmingo/Aniworld/main/provider.ts", "flags": "0/59",
+    "id": "aniworld", "version": "1.2.3",
+    "payloadURI": "https://raw.githubusercontent.com/meowmingo/Aniworld/main/provider.ts", "flags": "0/61",
     "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/ed831ec82a551bfd548d980f40eeea62db31aa5388b5967cfe3bdbb8df248528",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796627285144
+    "permalink": "https://www.virustotal.com/gui/file/aa998659a05cdd36443dd49564b419e9698acf8bea04d5cedcc3852a205872af",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797765719557
   },
   {
     "id": "anizone", "version": "1.0.1",
