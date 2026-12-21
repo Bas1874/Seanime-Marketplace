@@ -525,11 +525,11 @@
     "timestamp": 1771866081063, "hadWorkingTag": false
   },
   {
-    "id": "aq-anikoto", "version": "1.4.16",
+    "id": "aq-anikoto", "version": "1.4.17",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/anikoto/provider.ts",
-    "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/d0459c23927b9cb1f836557b45aa5a64dc37ff1888b23183ca7be4a097192938",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796569607356
+    "flags": "0/60", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/3b76d3826a1f2a283fd83cb2f96bfb35183e0702c1bd390eca6a6d3aed732224",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797852325699
   },
   {
     "id": "aq-animepahe", "version": "0.2.44",
@@ -567,18 +567,18 @@
     "lastWorkingVersion": "3.10.3", "hadWorkingTag": true, "timestamp": 1790435499561
   },
   {
-    "id": "aq-kickassanime", "version": "0.1.7",
+    "id": "aq-kickassanime", "version": "0.1.8",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/provider.ts",
     "flags": "0/60", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/0110eb9c0e6c1d9b6714528feef7113b7c91251b1e73ce25698ec212528f071d",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797751302521
+    "permalink": "https://www.virustotal.com/gui/file/668eaa6ff34146fcb6c258de7a536e9ec0724bde776f98fb80aab4bdc5678e33",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797852432870
   },
   {
-    "id": "aq-mkissa", "version": "0.1.6",
+    "id": "aq-mkissa", "version": "0.1.7",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/provider.ts",
     "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/d5916c493c24438503eb8d258cf4445cceb407721e25985d43cc34de66c62b87",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797204102899
+    "permalink": "https://www.virustotal.com/gui/file/ee695096a21d3c7f565e660db090334958b698c4a0154401778b2524ff243946",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797852156529
   },
   {
     "id": "aq-seatags", "version": "1.7.25",
