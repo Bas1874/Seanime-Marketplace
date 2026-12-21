@@ -490,11 +490,11 @@
     "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1792794416220
   },
   {
-    "id": "AniToast", "version": "1.0.2",
-    "payloadURI": "https://raw.githubusercontent.com/meowmingo/AniToast/main/provider.ts", "flags": "0/61",
+    "id": "AniToast", "version": "1.0.3",
+    "payloadURI": "https://raw.githubusercontent.com/meowmingo/AniToast/main/provider.ts", "flags": "0/62",
     "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/7036b0b0f3c1e89819255f536fb25188a54d825e8ee7954d9110b6be95c6bd8a",
-    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1796583951822
+    "permalink": "https://www.virustotal.com/gui/file/23f133c1a1a961d03a49d502d9f191d8174d81f960998519104ccdec44bca1a6",
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797880889508
   },
   {
     "id": "anitube", "version": "1.1.1",
