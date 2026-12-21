@@ -878,18 +878,18 @@
     "addedAt": "2025-10-22T16:26:58.031Z", "updatedAt": "2026-10-30T02:24:57.227Z"
   },
   {
-    "id": "aq-anikoto", "name": "Anikoto", "version": "1.4.16", "author": "aquaryuo",
+    "id": "aq-anikoto", "name": "Anikoto", "version": "1.4.17", "author": "aquaryuo",
     "description": "Only anikoto compatibility layer you'll ever need", "type": "onlinestream-provider",
     "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/anikoto/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/anikoto/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/anikoto/provider.ts",
-    "website": "https://anikototv.to", "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/d0459c23927b9cb1f836557b45aa5a64dc37ff1888b23183ca7be4a097192938",
+    "website": "https://anikototv.to", "flags": "0/60", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/3b76d3826a1f2a283fd83cb2f96bfb35183e0702c1bd390eca6a6d3aed732224",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124","1505937222891733062"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 4, "threadId": "1559282505683574975",
-    "addedAt": "2026-10-12T19:11:59.423Z", "updatedAt": "2026-12-06T15:06:47.629Z"
+    "addedAt": "2026-10-12T19:11:59.423Z", "updatedAt": "2026-12-21T11:27:13.107Z"
   },
   {
     "id": "aq-anizone", "name": "AniZone", "version": "1.1.45", "author": "aquaryuo",
@@ -906,32 +906,32 @@
     "addedAt": "2026-10-12T19:28:55.479Z", "updatedAt": "2026-11-12T22:20:44.242Z"
   },
   {
-    "id": "aq-kickassanime", "name": "KickAssAnime", "version": "0.1.7", "author": "aquaryuo",
+    "id": "aq-kickassanime", "name": "KickAssAnime", "version": "0.1.8", "author": "aquaryuo",
     "description": "Only kickassanime compatibility layer you'll ever need. Dub streams carry both audio tracks — pick English in the player's audio menu once and Seanime remembers it for that series.",
     "type": "onlinestream-provider", "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/kickassanime/provider.ts",
     "website": "https://kaa.al", "flags": "0/60", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/0110eb9c0e6c1d9b6714528feef7113b7c91251b1e73ce25698ec212528f071d",
+    "permalink": "https://www.virustotal.com/gui/file/668eaa6ff34146fcb6c258de7a536e9ec0724bde776f98fb80aab4bdc5678e33",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 4, "threadId": "1559291171090595861",
-    "addedAt": "2026-10-12T19:46:25.417Z", "updatedAt": "2026-12-20T07:21:42.755Z"
+    "addedAt": "2026-10-12T19:46:25.417Z", "updatedAt": "2026-12-21T11:27:13.107Z"
   },
   {
-    "id": "aq-mkissa", "name": "MKissa", "version": "0.1.6", "author": "aquaryuo",
+    "id": "aq-mkissa", "name": "MKissa", "version": "0.1.7", "author": "aquaryuo",
     "description": "Only mkissa compatibility layer you'll ever need", "type": "onlinestream-provider",
     "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/icon.png",
     "manifestURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/aquaryuo/seanime/main/extensions/mkissa/provider.ts",
     "website": "https://mkissa.to", "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/d5916c493c24438503eb8d258cf4445cceb407721e25985d43cc34de66c62b87",
+    "permalink": "https://www.virustotal.com/gui/file/ee695096a21d3c7f565e660db090334958b698c4a0154401778b2524ff243946",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1559345374219604079",
-    "addedAt": "2026-10-12T23:21:48.450Z", "updatedAt": "2026-12-13T23:21:43.131Z"
+    "addedAt": "2026-10-12T23:21:48.450Z", "updatedAt": "2026-12-21T11:27:13.107Z"
   },
   {
     "id": "archive-org", "name": "Internet Archive", "version": "1.0.0", "author": "Lampe332",
