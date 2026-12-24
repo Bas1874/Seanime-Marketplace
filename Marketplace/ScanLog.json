@@ -305,7 +305,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/anime/animegg/provider.js",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/365959d6bfa0b4b0b409ef517cb940c410d59c67fa2e016cfd4d2c5772db4adc",
-    "lastWorkingVersion": "3.8.7", "hadWorkingTag": false, "timestamp": 1797448890764
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1797448890764
   },
   {
     "id": "animeheaven", "version": "1.1.6",
