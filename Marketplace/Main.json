@@ -1,5 +1,20 @@
 [
   {
+    "id": "aar-semantic-search", "name": "Anime Akashic Records (AAR)", "version": "0.9.0",
+    "author": "Anime Akashic Records",
+    "description": "Semantic anime/manga search (local library or 221k+ catalog), timestamped scene/lore finder, and multi-seed recommendations — powered by the official aarecords SDK. Supports Cloud API (https://aarecords.tech/signup) and optional Local Offline AI (NVIDIA CUDA, AMD/Intel DirectML, Apple MPS, CPU + Qdrant Embedded).",
+    "type": "plugin", "language": "javascript", "lang": "multi",
+    "icon": "https://aarecords.tech/assets/img/icon-192.png",
+    "manifestURI": "https://raw.githubusercontent.com/Meaha2000/aar-seanime/main/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/Meaha2000/aar-seanime/main/dist/plugin.js",
+    "website": "https://aarecords.tech", "flags": "0/62", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/ad295cb0c8c4877114392eec117446b355393cba00e26acfa98531470bc6ffc0",
+    "workingTag": false, "brokenTag": false, "deprecatedTag": false,
+    "tags": ["1437869415344377887","1359183394512048148","1360636715643179231"], "scannedOnVersion": "3.10.5",
+    "lastWorkingVersion": null, "stars": 0, "threadId": "1585837378352971847", "addedAt": "2026-12-25T01:51:34.433Z",
+    "updatedAt": "2026-12-25T03:21:43.320Z"
+  },
+  {
     "id": "account-switcher", "name": "Account Switcher", "version": "1.0.0", "author": "FracturedSora & Pal",
     "description": "Allows you to switch between multiple AniList accounts swiftly", "type": "plugin",
     "language": "typescript", "lang": "multi", "icon": "https://anilist.co/img/icons/android-chrome-512x512.png",
@@ -358,16 +373,16 @@
     "addedAt": "2025-07-19T13:42:54.545Z", "updatedAt": "2026-07-03T13:57:01.706Z"
   },
   {
-    "id": "anime-sama-anime", "name": "Anime-Sama", "version": "1.1.3", "author": "Rafou376",
+    "id": "anime-sama-anime", "name": "Anime-Sama", "version": "1.2.0", "author": "Acropode",
     "description": "Anime-Sama est une plateforme française de streaming d'anime", "type": "onlinestream-provider",
     "language": "javascript", "lang": "fr",
-    "icon": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/onlinestream/anime-sama-anime/icon.ico",
-    "manifestURI": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/onlinestream/anime-sama-anime/manifest.json",
+    "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/onlinestream/anime-sama-anime/icon.png",
+    "manifestURI": "https://github.com/Acropode/extensions/releases/download/anime-sama-anime/anime-sama-anime.json",
     "payloadURI": "", "website": "https://anime-sama.tv", "flags": "Unscanned", "flaggedBy": [], "permalink": "",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1505937222891733062","1359183147123867881","1359183296591823124","1360636715643179231"],
     "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 2, "threadId": "1564438807380758638",
-    "addedAt": "2026-10-27T00:41:17.547Z", "updatedAt": "2026-12-13T15:21:05.080Z"
+    "addedAt": "2026-10-27T00:41:17.547Z", "updatedAt": "2026-12-25T03:21:43.554Z"
   },
   {
     "id": "anime-sama-vip-online-streaming", "name": "FR | Anime-Sama VIP", "version": "1.0.1",
@@ -1583,16 +1598,16 @@
     "updatedAt": "2026-08-27T00:06:58.007Z"
   },
   {
-    "id": "french-stream", "name": "French Stream", "version": "1.2.5", "author": "Rafou376",
+    "id": "french-stream", "name": "French Stream", "version": "1.3.0", "author": "Acropode",
     "description": "French Stream est une plateforme française de streaming pour séries et films",
     "type": "onlinestream-provider", "language": "javascript", "lang": "fr",
-    "icon": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/onlinestream/french-stream/icon.ico",
-    "manifestURI": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/onlinestream/french-stream/manifest.json",
+    "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/onlinestream/french-stream/icon.png",
+    "manifestURI": "https://github.com/Acropode/extensions/releases/download/french-stream/french-stream.json",
     "payloadURI": "", "website": "https://french-stream.net", "flags": "Unscanned", "flaggedBy": [], "permalink": "",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183296591823124","1505937222891733062","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 0, "threadId": "1545383472682635334",
-    "addedAt": "2026-09-04T10:42:11.724Z", "updatedAt": "2026-11-14T18:13:51.241Z"
+    "addedAt": "2026-09-04T10:42:11.724Z", "updatedAt": "2026-12-25T03:21:43.554Z"
   },
   {
     "id": "friend-stats", "name": "Friend stats", "version": "1.2.2", "author": "Kaktus",
@@ -1665,16 +1680,16 @@
     "addedAt": "2025-08-11T00:45:46.328Z", "updatedAt": "2026-08-27T00:06:58.007Z"
   },
   {
-    "id": "hentai-origines", "name": "Hentai Origines (18+)", "version": "1.0.4", "author": "Rafou376",
+    "id": "hentai-origines", "name": "Hentai Origines (18+)", "version": "1.1.0", "author": "Acropode",
     "description": "Hentai Origines est une plateforme française de scantrad pour adultes", "type": "manga-provider",
     "language": "javascript", "lang": "fr",
-    "icon": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/hentai-origines/icon.ico",
-    "manifestURI": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/hentai-origines/manifest.json",
+    "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/hentai-origines/icon.png",
+    "manifestURI": "https://github.com/Acropode/extensions/releases/download/hentai-origines/hentai-origines.json",
     "payloadURI": "", "website": "https://hentai-origines.com", "flags": "Unscanned", "flaggedBy": [],
     "permalink": "", "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1561358697974997147","1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 0, "threadId": "1547766165139497031",
-    "addedAt": "2026-09-11T00:30:09.874Z", "updatedAt": "2026-11-14T18:13:51.241Z"
+    "addedAt": "2026-09-11T00:30:09.874Z", "updatedAt": "2026-12-25T03:21:43.554Z"
   },
   {
     "id": "hentai2read", "name": "Hentai2Read (18+)", "version": "1.0.0", "author": "eepyboba",
@@ -1750,6 +1765,18 @@
     "tags": ["1359183147123867881","1359183296591823124","1561358697974997147","1360636715643179231"],
     "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 4, "threadId": "1441782637743181935",
     "addedAt": "2025-11-22T13:29:27.864Z", "updatedAt": "2026-07-16T12:33:24.314Z"
+  },
+  {
+    "id": "hentaitv-bundle", "name": "Hentai.tv Auto-Start", "version": "2.5.0", "author": "Nick",
+    "description": "18+ · Hentai.tv, Hanime and HentaiOcean in one provider for Windows x64. No .NET 8 required. If WebView2 is missing, confirm the included Microsoft online setup on the server PC.",
+    "type": "plugin", "language": "javascript", "lang": "en",
+    "icon": "data:image/png;base64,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",
+    "manifestURI": "https://github.com/Lampe332/seanime-hentaitv/releases/latest/download/hentaitv-bundle.json",
+    "payloadURI": "", "website": "https://hentai.tv/", "flags": "Unscanned", "flaggedBy": [], "permalink": "",
+    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
+    "tags": ["1359183147123867881","1359183296591823124","1359183394512048148","1561358697974997147"],
+    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 0, "threadId": "1585851258684706948",
+    "addedAt": "2026-12-25T02:46:43.762Z", "updatedAt": "2026-12-25T03:21:43.554Z"
   },
   {
     "id": "hentaiworld", "name": "HentaiWorld", "version": "1.1.2", "author": "Pal",
@@ -1879,7 +1906,7 @@
     "website": "https://github.com/Lampe332/seanime-medley", "flags": "Unscanned", "flaggedBy": [], "permalink": "",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124","1505937222891733062"], "scannedOnVersion": "3.10.5",
-    "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1585421743202500789",
+    "lastWorkingVersion": "3.10.5", "stars": 2, "threadId": "1585421743202500789",
     "addedAt": "2026-12-23T22:19:59.291Z", "updatedAt": "2026-12-24T23:20:55.002Z"
   },
   {
@@ -2305,16 +2332,16 @@
     "updatedAt": "2026-07-06T15:13:11.445Z"
   },
   {
-    "id": "mangalib", "name": "MangaLib", "version": "1.0.4", "author": "Rafou376",
+    "id": "mangalib", "name": "MangaLib", "version": "1.1.0", "author": "Acropode",
     "description": "MangaLib — это русскоязычная платформа сканлейта", "type": "manga-provider",
     "language": "javascript", "lang": "ru",
-    "icon": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/mangalib/icon.ico",
-    "manifestURI": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/mangalib/manifest.json",
+    "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/mangalib/icon.png",
+    "manifestURI": "https://github.com/Acropode/extensions/releases/download/mangalib/mangalib.json",
     "payloadURI": "", "website": "https://mangalib.org", "flags": "Unscanned", "flaggedBy": [], "permalink": "",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 2, "threadId": "1549530163774099537",
-    "addedAt": "2026-09-15T21:19:39.922Z", "updatedAt": "2026-11-14T18:13:51.241Z"
+    "addedAt": "2026-09-15T21:19:39.922Z", "updatedAt": "2026-12-25T03:21:43.554Z"
   },
   {
     "id": "mangalivre-tv", "name": "MangaLivre.tv", "version": "1.1.10", "author": "jhoorodr",
@@ -2404,15 +2431,16 @@
     "addedAt": "2026-10-25T12:22:34.033Z", "updatedAt": "2026-11-10T18:15:28.460Z"
   },
   {
-    "id": "mangataro", "name": "MangaTaro", "version": "1.0.1", "author": "Rafou376",
+    "id": "mangataro", "name": "MangaTaro", "version": "1.1.0", "author": "Acropode",
     "description": "MangaTaro is an English scanlation platform", "type": "manga-provider", "language": "javascript",
-    "lang": "en", "icon": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/mangataro/icon.ico",
-    "manifestURI": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/mangataro/manifest.json",
+    "lang": "en",
+    "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/mangataro/icon.png",
+    "manifestURI": "https://github.com/Acropode/extensions/releases/download/mangataro/mangataro.json",
     "payloadURI": "", "website": "https://mangataro.org", "flags": "Unscanned", "flaggedBy": [], "permalink": "",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 4, "threadId": "1560980565648351232",
-    "addedAt": "2026-10-17T11:39:28.467Z", "updatedAt": "2026-11-14T18:13:51.241Z"
+    "addedAt": "2026-10-17T11:39:28.467Z", "updatedAt": "2026-12-25T03:21:43.554Z"
   },
   {
     "id": "mangatown", "name": "MangaTown", "version": "1.0.0", "author": "Pal",
@@ -2812,15 +2840,16 @@
     "addedAt": "2026-05-24T00:55:02.662Z", "updatedAt": "2026-07-03T13:57:01.706Z"
   },
   {
-    "id": "nihonkuni", "name": "NihonKuni", "version": "1.0.2", "author": "Rafou376",
+    "id": "nihonkuni", "name": "NihonKuni", "version": "1.1.0", "author": "Acropode",
     "description": "NihonKuniは未加工の生スキャン（raw）を提供するプラットフォームです。", "type": "manga-provider", "language": "javascript",
-    "lang": "ja", "icon": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/nihonkuni/icon.ico",
-    "manifestURI": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/nihonkuni/manifest.json",
+    "lang": "ja",
+    "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/nihonkuni/icon.png",
+    "manifestURI": "https://github.com/Acropode/extensions/releases/download/nihonkuni/nihonkuni.json",
     "payloadURI": "", "website": "https://nihonkuni.com", "flags": "Unscanned", "flaggedBy": [], "permalink": "",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 2, "threadId": "1554959063291400332",
-    "addedAt": "2026-09-30T20:52:10.431Z", "updatedAt": "2026-11-14T18:13:51.241Z"
+    "addedAt": "2026-09-30T20:52:10.431Z", "updatedAt": "2026-12-25T03:21:43.554Z"
   },
   {
     "id": "no-cap-ratings", "name": "No Cap Ratings", "version": "1.0.0", "author": "nnotwen",
@@ -3440,16 +3469,16 @@
     "addedAt": "2026-04-26T12:40:31.878Z", "updatedAt": "2026-12-17T11:21:00.567Z"
   },
   {
-    "id": "slashlib", "name": "SlashLib", "version": "1.0.4", "author": "Rafou376",
+    "id": "slashlib", "name": "SlashLib", "version": "1.1.0", "author": "Acropode",
     "description": "SlashLib — это русскоязычная платформа сканлейта", "type": "manga-provider",
     "language": "javascript", "lang": "ru",
-    "icon": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/slashlib/icon.ico",
-    "manifestURI": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/slashlib/manifest.json",
+    "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/slashlib/icon.png",
+    "manifestURI": "https://github.com/Acropode/extensions/releases/download/slashlib/slashlib.json",
     "payloadURI": "", "website": "https://v2.shlib.life", "flags": "Unscanned", "flaggedBy": [], "permalink": "",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1549520251232976966",
-    "addedAt": "2026-09-15T20:40:16.588Z", "updatedAt": "2026-11-14T18:13:51.241Z"
+    "addedAt": "2026-09-15T20:40:16.588Z", "updatedAt": "2026-12-25T03:21:43.554Z"
   },
   {
     "id": "snow-effect", "name": "Seanime Snow effect", "version": "1.1.1", "author": "Pal",
@@ -3970,16 +3999,16 @@
     "addedAt": "2026-09-23T15:18:58.755Z", "updatedAt": "2026-10-07T18:08:07.438Z"
   },
   {
-    "id": "westmanga", "name": "WestManga", "version": "1.0.0", "author": "Rafou376",
+    "id": "westmanga", "name": "WestManga", "version": "1.1.0", "author": "Acropode",
     "description": "WestManga adalah situs komik terjemahan bahasa Indonesia", "type": "manga-provider",
     "language": "javascript", "lang": "id",
-    "icon": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/westmanga/icon.ico",
-    "manifestURI": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/westmanga/manifest.json",
+    "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/westmanga/icon.png",
+    "manifestURI": "https://github.com/Acropode/extensions/releases/download/westmanga/westmanga.json",
     "payloadURI": "", "website": "https://v1.westmanga.my", "flags": "Unscanned", "flaggedBy": [], "permalink": "",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
     "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1573973958607372391",
-    "addedAt": "2026-11-22T08:10:34.754Z", "updatedAt": "2026-11-22T10:13:55.162Z"
+    "addedAt": "2026-11-22T08:10:34.754Z", "updatedAt": "2026-12-25T03:21:43.554Z"
   },
   {
     "id": "xcomic", "name": "xComic", "version": "1.0.0", "author": "Pal",
@@ -4006,16 +4035,15 @@
     "updatedAt": "2026-07-03T13:57:01.706Z"
   },
   {
-    "id": "zazaza", "name": "ZazaZa", "version": "1.0.5", "author": "Rafou376",
+    "id": "zazaza", "name": "ZazaZa", "version": "1.1.0", "author": "Acropode",
     "description": "ZazaZa — это русскоязычная платформа сканлейта", "type": "manga-provider",
     "language": "javascript", "lang": "ru",
-    "icon": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/zazaza/icon.ico",
-    "manifestURI": "https://raw.githubusercontent.com/rafou376/seanime-pl/main/src/manga/zazaza/manifest.json",
-    "payloadURI": "", "website": "https://b.zazaza.me", "flags": "Unscanned", "flaggedBy": [], "permalink": "",
-    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
-    "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.5",
-    "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1549761624804429824",
-    "addedAt": "2026-09-16T12:39:24.532Z", "updatedAt": "2026-11-14T18:13:51.241Z"
+    "icon": "https://raw.githubusercontent.com/Acropode/extensions-source/main/src/extensions/manga/zazaza/icon.png",
+    "manifestURI": "https://github.com/Acropode/extensions/releases/download/zazaza/zazaza.json", "payloadURI": "",
+    "website": "https://b.zazaza.me", "flags": "Unscanned", "flaggedBy": [], "permalink": "", "workingTag": true,
+    "brokenTag": false, "deprecatedTag": false, "tags": ["1359183211099459916","1360636715643179231"],
+    "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 1, "threadId": "1549761624804429824",
+    "addedAt": "2026-09-16T12:39:24.532Z", "updatedAt": "2026-12-25T03:21:43.554Z"
   },
   {
     "id": "zinmanga", "name": "ZinManga", "version": "1.0.0", "author": "Pal",
