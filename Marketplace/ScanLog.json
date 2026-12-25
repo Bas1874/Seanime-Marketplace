@@ -1,5 +1,12 @@
 [
   {
+    "id": "aar-semantic-search", "version": "0.9.0",
+    "payloadURI": "https://raw.githubusercontent.com/Meaha2000/aar-seanime/main/dist/plugin.js", "flags": "0/62",
+    "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/ad295cb0c8c4877114392eec117446b355393cba00e26acfa98531470bc6ffc0",
+    "lastWorkingVersion": null, "hadWorkingTag": false, "timestamp": 1798168903320
+  },
+  {
     "id": "account-switcher", "version": "1.0.0",
     "payloadURI": "https://raw.githubusercontent.com/FracturedSora/Seanime-Account-Switcher/refs/heads/main/AccountSwitcher.js",
     "flags": "0/61", "flaggedBy": [],
