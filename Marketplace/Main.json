@@ -9,10 +9,10 @@
     "payloadURI": "https://raw.githubusercontent.com/Meaha2000/aar-seanime/main/dist/plugin.js",
     "website": "https://aarecords.tech", "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/ad295cb0c8c4877114392eec117446b355393cba00e26acfa98531470bc6ffc0",
-    "workingTag": false, "brokenTag": false, "deprecatedTag": false,
+    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1437869415344377887","1359183394512048148","1360636715643179231"], "scannedOnVersion": "3.10.5",
-    "lastWorkingVersion": null, "stars": 0, "threadId": "1585837378352971847", "addedAt": "2026-12-25T01:51:34.433Z",
-    "updatedAt": "2026-12-25T03:21:43.320Z"
+    "lastWorkingVersion": "3.10.5", "stars": 0, "threadId": "1585837378352971847",
+    "addedAt": "2026-12-25T01:51:34.433Z", "updatedAt": "2026-12-25T03:21:43.320Z"
   },
   {
     "id": "account-switcher", "name": "Account Switcher", "version": "1.0.0", "author": "FracturedSora & Pal",
