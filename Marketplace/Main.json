@@ -1767,7 +1767,7 @@
     "addedAt": "2025-11-22T13:29:27.864Z", "updatedAt": "2026-07-16T12:33:24.314Z"
   },
   {
-    "id": "hentaitv-bundle", "name": "Hentai.tv Auto-Start", "version": "2.5.2", "author": "Nick",
+    "id": "hentaitv-bundle", "name": "Hentai.tv Auto-Start", "version": "2.6.0", "author": "Nick",
     "description": "18+ · Installs the streaming provider and starts its Windows helper. Choose Allow to enable Hentai.tv.",
     "type": "plugin", "language": "javascript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/Lampe332/seanime-hentaitv/5841e9d4834c9c085b5b04481c72ca578bc16eb7/assets/icon.png",
@@ -1776,7 +1776,7 @@
     "flaggedBy": [], "permalink": "", "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124","1359183394512048148","1561358697974997147"],
     "scannedOnVersion": "3.10.5", "lastWorkingVersion": "3.10.5", "stars": 3, "threadId": "1585851258684706948",
-    "addedAt": "2026-12-25T02:46:43.762Z", "updatedAt": "2026-12-25T07:20:57.033Z"
+    "addedAt": "2026-12-25T02:46:43.762Z", "updatedAt": "2026-12-26T07:20:59.094Z"
   },
   {
     "id": "hentaiworld", "name": "HentaiWorld", "version": "1.1.2", "author": "Pal",
