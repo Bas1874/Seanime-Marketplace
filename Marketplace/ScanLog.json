@@ -4,7 +4,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Meaha2000/aar-seanime/main/dist/plugin.js", "flags": "0/62",
     "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/ad295cb0c8c4877114392eec117446b355393cba00e26acfa98531470bc6ffc0",
-    "lastWorkingVersion": null, "hadWorkingTag": false, "timestamp": 1798168903320
+    "lastWorkingVersion": "3.10.5", "hadWorkingTag": true, "timestamp": 1798168903320
   },
   {
     "id": "account-switcher", "version": "1.0.0",
