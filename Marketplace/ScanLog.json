@@ -1209,11 +1209,11 @@
     "timestamp": 1778207709073, "hadWorkingTag": false
   },
   {
-    "id": "mangabuddy", "version": "2.4.2",
+    "id": "mangabuddy", "version": "2.4.3",
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/manga/mangabuddy/provider.js",
     "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/dc27171769b9c47e6bc4da07704c33fc4aaa16d1d11045b4575c9d2548496d97",
-    "lastWorkingVersion": "3.8.7", "timestamp": 1781598744904, "hadWorkingTag": false
+    "permalink": "https://www.virustotal.com/gui/file/dda789701dd11a4a7ebd136adfc6828284c550e6b5f5cb70c8268f02e302ecb2",
+    "lastWorkingVersion": "3.8.7", "hadWorkingTag": false, "timestamp": 1798385074395
   },
   {
     "id": "mangacloud", "version": "1.0.0",
@@ -1563,6 +1563,13 @@
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/fad97acd25406b08ed4cb3a9eddb3cd295647c151997bc2122d3d5dd65c7d424",
     "lastWorkingVersion": "3.10.6", "hadWorkingTag": true, "timestamp": 1796844094298
+  },
+  {
+    "id": "pals-modified-android-ui", "version": "1.2.2",
+    "payloadURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/main/src/plugins/pals-modified-android-ui/main.ts",
+    "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/02139ba4fb8fe6fc331c9e322b9af96de6d319fa4c79db6d29099d96c3c114d4",
+    "lastWorkingVersion": "3.10.6", "hadWorkingTag": true, "timestamp": 1798384951930
   },
   {
     "id": "picked-for-you", "version": "1.2.0",
