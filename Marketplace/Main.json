@@ -1571,6 +1571,19 @@
     "addedAt": "2026-10-08T17:24:53.785Z", "updatedAt": "2026-10-08T18:05:22.974Z"
   },
   {
+    "id": "focuspause", "name": "FocusPause", "version": "1.0.0", "author": "Spook D. Lestibournes",
+    "description": "Automatically pauses video when Seanime loses focus and resumes when focused again.",
+    "type": "plugin", "language": "javascript", "lang": "multi",
+    "icon": "https://raw.githubusercontent.com/asmrokon/seanime-focus-pause/main/Icon.png",
+    "manifestURI": "https://raw.githubusercontent.com/asmrokon/seanime-focus-pause/main/focus-pause.json",
+    "payloadURI": "https://raw.githubusercontent.com/asmrokon/seanime-focus-pause/refs/heads/main/focus-pause.js",
+    "website": "https://github.com/asmrokon/seanime-focus-pause", "flags": "0/62", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/67c48f4ee32bc9db5a8519fb6d50e04e95f4f3d7b3bd9a7417b66d7532c596f7",
+    "workingTag": true, "brokenTag": false, "deprecatedTag": false, "tags": ["1359183394512048148"],
+    "scannedOnVersion": "3.10.6", "lastWorkingVersion": "3.10.6", "stars": 0, "threadId": "1586846170909515988",
+    "addedAt": "2026-12-27T20:40:09.321Z", "updatedAt": "2026-12-27T23:21:44.380Z"
+  },
+  {
     "id": "force-op-ed-skip", "name": "Force OP/ED Skip", "version": "1.0.12", "author": "DefnoJae",
     "description": "Reliably seeks past detected OP/ED ranges, with labelled chapter fallback and retries.",
     "type": "plugin", "language": "javascript", "lang": "multi",
