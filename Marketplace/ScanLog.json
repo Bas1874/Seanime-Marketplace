@@ -909,6 +909,13 @@
     "lastWorkingVersion": "3.10.6", "hadWorkingTag": true, "timestamp": 1791482598933
   },
   {
+    "id": "focuspause", "version": "1.0.0",
+    "payloadURI": "https://raw.githubusercontent.com/asmrokon/seanime-focus-pause/refs/heads/main/focus-pause.js",
+    "flags": "0/62", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/67c48f4ee32bc9db5a8519fb6d50e04e95f4f3d7b3bd9a7417b66d7532c596f7",
+    "lastWorkingVersion": "3.10.6", "hadWorkingTag": true, "timestamp": 1798413704380
+  },
+  {
     "id": "fouranimegg", "version": "1.1.0",
     "payloadURI": "https://raw.githubusercontent.com/KoDevV2/online-streaming-providers/refs/heads/main/4anime/source.ts",
     "flags": "0/62", "flaggedBy": [],
