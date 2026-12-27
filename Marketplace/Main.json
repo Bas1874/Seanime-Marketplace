@@ -2224,18 +2224,18 @@
     "updatedAt": "2026-07-03T13:57:01.706Z"
   },
   {
-    "id": "mangabuddy", "name": "MangaBuddy", "version": "2.4.2", "author": "Pal",
+    "id": "mangabuddy", "name": "MangaBuddy", "version": "2.4.3", "author": "Pal",
     "description": "MangaBuddy is a manga provider for Seanime", "type": "manga-provider", "language": "javascript",
     "lang": "en",
     "icon": "https://raw.githubusercontent.com/pal-droid/seanime-providers/refs/heads/main/public/mangabuddy.png",
     "manifestURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/manga/mangabuddy/manifest.json",
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/manga/mangabuddy/provider.js",
     "website": "", "flags": "0/61", "flaggedBy": [],
-    "permalink": "https://www.virustotal.com/gui/file/dc27171769b9c47e6bc4da07704c33fc4aaa16d1d11045b4575c9d2548496d97",
+    "permalink": "https://www.virustotal.com/gui/file/dda789701dd11a4a7ebd136adfc6828284c550e6b5f5cb70c8268f02e302ecb2",
     "workingTag": false, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.6",
     "lastWorkingVersion": "3.8.7", "stars": 7, "threadId": "1429860669502783651",
-    "addedAt": "2025-10-20T15:55:49.136Z", "updatedAt": "2026-07-03T13:57:01.706Z"
+    "addedAt": "2025-10-20T15:55:49.136Z", "updatedAt": "2026-12-27T15:24:34.635Z"
   },
   {
     "id": "mangadex", "name": "MangaDex", "version": "1.0.3", "author": "Faddix",
@@ -2999,6 +2999,20 @@
     "tags": ["1359183211099459916","1360636715643179231"], "scannedOnVersion": "3.10.6",
     "lastWorkingVersion": "3.10.6", "stars": 0, "threadId": "1580271000925245541",
     "addedAt": "2026-12-09T17:12:46.636Z", "updatedAt": "2026-12-09T19:21:34.298Z"
+  },
+  {
+    "id": "pals-modified-android-ui", "name": "Pal's modified Android UI", "version": "1.2.2",
+    "author": "Seanime-contributions",
+    "description": "A mobile-only Seanime Android-inspired layout with bottom navigation, compact home/detail/library/torrent views, settings shortcuts, touch player gestures, and mobile performance tweaks. Desktop widths remain unchanged.",
+    "type": "plugin", "language": "typescript", "lang": "multi", "icon": "",
+    "manifestURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/main/src/plugins/pals-modified-android-ui/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/main/src/plugins/pals-modified-android-ui/main.ts",
+    "website": "https://github.com/Seanime-contributions/Seanime-Android", "flags": "0/61", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/02139ba4fb8fe6fc331c9e322b9af96de6d319fa4c79db6d29099d96c3c114d4",
+    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
+    "tags": ["1359259306087940146","1359183394512048148"], "scannedOnVersion": "3.10.6",
+    "lastWorkingVersion": "3.10.6", "stars": 0, "threadId": "1586754906117775462",
+    "addedAt": "2026-12-27T14:37:30.099Z", "updatedAt": "2026-12-27T15:22:31.930Z"
   },
   {
     "id": "picked-for-you", "name": "Picked For You", "version": "1.2.0", "author": "kRYstall9",
