@@ -803,7 +803,7 @@
     "updatedAt": "2026-07-03T13:57:01.706Z"
   },
   {
-    "id": "anipm", "name": "AniPM", "version": "1.0.1", "author": "Thekingcrusher",
+    "id": "anipm", "name": "AniPM", "version": "1.0.2", "author": "Thekingcrusher",
     "description": "AniPM is a online stream provider for both soft/hard subs and dub.",
     "type": "onlinestream-provider", "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/Thekingcrusher/online-stream-providers/refs/heads/main/anipm/logo.png",
@@ -812,7 +812,7 @@
     "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124","1505937222891733062"], "scannedOnVersion": "3.10.6",
     "lastWorkingVersion": "3.10.6", "stars": 2, "threadId": "1560860450240069723",
-    "addedAt": "2026-10-17T03:42:10.722Z", "updatedAt": "2026-12-17T03:21:30.964Z"
+    "addedAt": "2026-10-17T03:42:10.722Z", "updatedAt": "2026-12-29T11:21:00.994Z"
   },
   {
     "id": "anirena", "name": "AniRena", "version": "1.0.1", "author": "eepyboba",
@@ -1872,7 +1872,7 @@
     "addedAt": "2026-04-11T13:41:56.990Z", "updatedAt": "2026-12-16T15:24:05.283Z"
   },
   {
-    "id": "kaa", "name": "KickAssAnime", "version": "1.0.8", "author": "Thekingcrusher",
+    "id": "kaa", "name": "KickAssAnime", "version": "1.0.9", "author": "Thekingcrusher",
     "description": "KickAssAnime is an online stream provider for both sub and dub with soft subs.",
     "type": "onlinestream-provider", "language": "typescript", "lang": "en",
     "icon": "https://raw.githubusercontent.com/Thekingcrusher/online-stream-providers/refs/heads/main/kaa/logo.ico",
@@ -1881,7 +1881,7 @@
     "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124","1505937222891733062"], "scannedOnVersion": "3.10.6",
     "lastWorkingVersion": "3.10.6", "stars": 6, "threadId": "1407866604762566706",
-    "addedAt": "2025-08-20T23:19:15.472Z", "updatedAt": "2026-10-07T10:01:39.534Z"
+    "addedAt": "2025-08-20T23:19:15.472Z", "updatedAt": "2026-12-29T11:21:00.994Z"
   },
   {
     "id": "kagane-source", "name": "Kagane", "version": "1.0.2", "author": "jabifx",
@@ -1911,16 +1911,16 @@
     "addedAt": "2025-12-06T18:40:56.766Z", "updatedAt": "2026-07-03T13:57:01.706Z"
   },
   {
-    "id": "klangspur", "name": "Medley", "version": "0.24.5", "author": "Lampe",
+    "id": "klangspur", "name": "Medley", "version": "0.24.6", "author": "Lampe",
     "description": "Anime series and movies from 45 sources in one entry. Starts in the language you choose and falls back to your next choice.",
     "type": "onlinestream-provider", "language": "javascript", "lang": "multi",
     "icon": "https://raw.githubusercontent.com/Lampe332/seanime-medley/main/assets/medley-160.png",
-    "manifestURI": "https://raw.githubusercontent.com/Lampe332/seanime-medley/main/klangspur.json", "payloadURI": "",
+    "manifestURI": "https://raw.githubusercontent.com/Lampe332/seanime-medley/main/medley.json", "payloadURI": "",
     "website": "https://github.com/Lampe332/seanime-medley", "flags": "Unscanned", "flaggedBy": [], "permalink": "",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124","1505937222891733062"], "scannedOnVersion": "3.10.6",
     "lastWorkingVersion": "3.10.6", "stars": 2, "threadId": "1585421743202500789",
-    "addedAt": "2026-12-23T22:19:59.291Z", "updatedAt": "2026-12-28T07:20:59.551Z"
+    "addedAt": "2026-12-23T22:19:59.291Z", "updatedAt": "2026-12-29T11:21:00.994Z"
   },
   {
     "id": "knaben", "name": "Knaben", "version": "1.1.0", "author": "aor-rex",
