@@ -631,7 +631,7 @@
     "permalink": "https://www.virustotal.com/gui/file/e1bea0c9f010608644734113ee59d79304a6df52d13f17e4dec8656e5b126026",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183394512048148"], "scannedOnVersion": "3.10.6",
-    "lastWorkingVersion": "3.10.6", "stars": 2, "threadId": "1570131636538970132",
+    "lastWorkingVersion": "3.10.6", "stars": 3, "threadId": "1570131636538970132",
     "addedAt": "2026-11-11T17:42:33.786Z", "updatedAt": "2026-11-19T02:14:09.623Z"
   },
   {
@@ -1063,6 +1063,20 @@
     "tags": ["1359259306087940146","1359183211099459916"], "scannedOnVersion": "3.10.6",
     "lastWorkingVersion": "3.10.6", "stars": 1, "threadId": "1536660651068629012",
     "addedAt": "2026-08-11T09:00:48.989Z", "updatedAt": "2026-08-17T20:13:56.938Z"
+  },
+  {
+    "id": "blakite", "name": "Blakite", "version": "1.0.0", "author": "Pal",
+    "description": "Blakite catalog anime provider with season-aware episode lists and direct quality sources.",
+    "type": "onlinestream-provider", "language": "javascript", "lang": "hi",
+    "icon": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/main/public/blakite.jpg",
+    "manifestURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/src/anime/blakite/manifest.json",
+    "payloadURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/src/anime/blakite/provider.js",
+    "website": "", "flags": "0/59", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/19a828c035da80800d66db520a12a74956eddb3b8a1128c5d2dfc3928211ef34",
+    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
+    "tags": ["1359183147123867881","1359183296591823124","1360636715643179231"], "scannedOnVersion": "3.10.6",
+    "lastWorkingVersion": "3.10.6", "stars": 0, "threadId": "1588641720374137044",
+    "addedAt": "2027-01-01T19:35:01.673Z", "updatedAt": "2027-01-01T23:22:17.729Z"
   },
   {
     "id": "bokugents", "name": "Bokugents", "version": "1.0.4", "author": "branrgx",
@@ -2739,7 +2753,7 @@
     "permalink": "https://www.virustotal.com/gui/file/46083ab7158a4f5fee184098375228e9176ddc896dc09a01a5d18be625c6c3bc",
     "workingTag": false, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359259306087940146","1359183394512048148"], "scannedOnVersion": "3.10.6",
-    "lastWorkingVersion": null, "stars": 7, "threadId": "1472303380503199921", "addedAt": "2026-02-14T18:47:59.986Z",
+    "lastWorkingVersion": null, "stars": 8, "threadId": "1472303380503199921", "addedAt": "2026-02-14T18:47:59.986Z",
     "updatedAt": "2026-07-03T13:57:01.706Z"
   },
   {
