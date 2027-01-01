@@ -1911,7 +1911,7 @@
     "addedAt": "2025-12-06T18:40:56.766Z", "updatedAt": "2026-07-03T13:57:01.706Z"
   },
   {
-    "id": "klangspur", "name": "Medley", "version": "0.24.6", "author": "Lampe",
+    "id": "klangspur", "name": "Medley", "version": "0.24.7", "author": "Lampe",
     "description": "Anime series and movies from 45 sources in one entry. Starts in the language you choose and falls back to your next choice.",
     "type": "onlinestream-provider", "language": "javascript", "lang": "multi",
     "icon": "https://raw.githubusercontent.com/Lampe332/seanime-medley/main/assets/medley-160.png",
@@ -1920,7 +1920,7 @@
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124","1505937222891733062"], "scannedOnVersion": "3.10.6",
     "lastWorkingVersion": "3.10.6", "stars": 2, "threadId": "1585421743202500789",
-    "addedAt": "2026-12-23T22:19:59.291Z", "updatedAt": "2026-12-29T11:21:00.994Z"
+    "addedAt": "2026-12-23T22:19:59.291Z", "updatedAt": "2027-01-01T11:20:57.457Z"
   },
   {
     "id": "knaben", "name": "Knaben", "version": "1.1.0", "author": "aor-rex",
