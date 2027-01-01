@@ -651,6 +651,13 @@
     "lastWorkingVersion": "3.10.6", "hadWorkingTag": true, "timestamp": 1786463917145
   },
   {
+    "id": "blakite", "version": "1.0.0",
+    "payloadURI": "https://raw.githubusercontent.com/Seanime-contributions/Seanime-Providers/refs/heads/main/src/anime/blakite/provider.js",
+    "flags": "0/59", "flaggedBy": [],
+    "permalink": "https://www.virustotal.com/gui/file/19a828c035da80800d66db520a12a74956eddb3b8a1128c5d2dfc3928211ef34",
+    "lastWorkingVersion": "3.10.6", "hadWorkingTag": true, "timestamp": 1798845737729
+  },
+  {
     "id": "bokugents", "version": "1.0.4",
     "payloadURI": "https://raw.githubusercontent.com/branrgx/seanime-extensions/main/src/Bokugents/main.ts",
     "flags": "0/60", "flaggedBy": [],
