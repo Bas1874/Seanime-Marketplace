@@ -11,28 +11,28 @@
     "payloadURI": "https://raw.githubusercontent.com/FracturedSora/Seanime-Account-Switcher/refs/heads/main/AccountSwitcher.js",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/3c4ea2c82385e5894241b08054fd051d6161325eaf8c0e312396273d4353a1dd",
-    "timestamp": 1772260703406, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1772260703406, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "Account-Switcher-Kolex06-Version", "version": "1.0.10",
     "payloadURI": "https://raw.githubusercontent.com/Kolex06/Seanime-Stuff/refs/heads/main/plugins/AccountSwitcherKolex06Version/provider.ts",
     "flags": "0/60", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/19f5e1723557e53f94d5e85899e0546fa725ff69716227c510137d0e29e7cff9",
-    "lastWorkingVersion": "3.10.6", "timestamp": 1780971382798, "hadWorkingTag": true
+    "lastWorkingVersion": "3.10.6", "timestamp": 1780971382798, "hadWorkingTag": false
   },
   {
     "id": "acg-rip-provider", "version": "1.0.2",
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/ACG.RIP-Torrent-Provider-Seanime/refs/heads/main/src/ACG.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/6b4bd41c16ec2b0c20794aa04cb6fd9e693de7248becb09c7ad195d193d94e81",
-    "timestamp": 1771873986694, "lastWorkingVersion": "3.10.6", "hadWorkingTag": true
+    "timestamp": 1771873986694, "lastWorkingVersion": "3.10.6", "hadWorkingTag": false
   },
   {
     "id": "Acgnx", "version": "1.0.3",
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/Acgnx-Seanime/refs/heads/main/src/Acgnx.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/a2682aadd568006a325d56a2197ba2112e889cd3b062b15f2e3ba4e90cc3a467",
-    "timestamp": 1771872921274, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771872921274, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "agefans", "version": "1.0.0",
@@ -144,7 +144,7 @@
     "payloadURI": "https://raw.githubusercontent.com/vsecoder/AniLiberty-Seanime/main/src/AniLiberty.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/396d7f28016845ee0ff9677bbb5f61f2d434625c02340f7fbb5f9fbe8d784f54",
-    "timestamp": 1771870620962, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771870620962, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "anilist-activity", "version": "1.3.16",
@@ -172,28 +172,28 @@
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/anilist-discussion/refs/heads/main/src/my-plugin.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/fe4427867f3b46cf2c5d33dfac8e08aab48a51c1eac40029267078ab205142fa",
-    "timestamp": 1771871021968, "lastWorkingVersion": "3.10.6", "hadWorkingTag": true
+    "timestamp": 1771871021968, "lastWorkingVersion": "3.10.6", "hadWorkingTag": false
   },
   {
     "id": "AniList-Discussions-Integrated-Player", "version": "0.1.2",
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/anilist-discussion/refs/heads/main/src/Integrated%20Player/Anilist%20Discussions%20(Integrated%20Player).ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/39c899b3a59cf85149b1931d961048c3aa5618cca25e2a2c04e2c1edce751619",
-    "timestamp": 1771868908014, "lastWorkingVersion": "3.10.6", "hadWorkingTag": true
+    "timestamp": 1771868908014, "lastWorkingVersion": "3.10.6", "hadWorkingTag": false
   },
   {
     "id": "anilist-favorites", "version": "1.2.2",
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/Anilist%20Favorites/provider.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/8ac3d18b2494d61bcb154f4a5a5fbefd65bf42a2e989aff307bfb79a2149ef86",
-    "timestamp": 1771870328426, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771870328426, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "anilist-forums", "version": "0.1.5",
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/Anilist%20Forums/provider.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/35ecd0c83047be025ac77be8551e53c0637da29a13c77d53f8e9b5cd4f2c0ead",
-    "timestamp": 1772211691763, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1772211691763, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "anilist-notifications", "version": "2.0.1",
@@ -263,7 +263,7 @@
     "payloadURI": "https://raw.githubusercontent.com/faddix/anime-notes/main/AnimeNotes.ts", "flags": "0/60",
     "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/7a77c34b81b3187bb81af89aeb410411034eb944d20bd3f7c96d4fe79147dda5",
-    "timestamp": 1771871268140, "lastWorkingVersion": "3.10.6", "hadWorkingTag": true
+    "timestamp": 1771871268140, "lastWorkingVersion": "3.10.6", "hadWorkingTag": false
   },
   {
     "id": "anime-sama-online-streaming", "version": "3.1.4",
@@ -634,7 +634,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/Banner-Remover/refs/heads/main/src/banner-remover.ts",
     "flags": "1/61", "flaggedBy": ["SUPERAntiSpyware"],
     "permalink": "https://www.virustotal.com/gui/file/8fab2772ab44ec9d8cd9bf811e494e8a944ec7c1c083e537dd9315d0e5fd8822",
-    "timestamp": 1771880015497, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771880015497, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "baozimh-manga-provider", "version": "1.0.1",
@@ -718,7 +718,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Cookie-Clicker/refs/heads/main/cookie-clicker.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/4cb7b5a5fd99d8d93f2eab444aa848413680a19467f2c8cc3d8565f32461d930",
-    "timestamp": 1771866767985, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771866767985, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "cornhub", "version": "1.0.3",
@@ -746,7 +746,7 @@
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/Custom%20CSS%20Manager/provider.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/3fbf6f2d8d333318eb4e6fdb524936d652cbd507643f5a9e26b79bdb01882444",
-    "timestamp": 1771868507440, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771868507440, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "custom-episode-metadata", "version": "1.2.3",
@@ -850,7 +850,7 @@
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/Discord%20RPC%20Hide%20NSFW/provider.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/2837deeaf5b26b9f364eec912aecb18f57ae31eef6755cfb798671ff114a7e1e",
-    "timestamp": 1771870574708, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771870574708, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "dkb", "version": "1.0.0",
@@ -871,7 +871,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/Doom-Seanime/refs/heads/main/src/Doom.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/590751a1d8cd18a10bd36ea93a78e6486f5ba909fe5fa82e42fff9f0a2eb0cee",
-    "lastWorkingVersion": "3.10.6", "timestamp": 1780696536973, "hadWorkingTag": true
+    "lastWorkingVersion": "3.10.6", "timestamp": 1780696536973, "hadWorkingTag": false
   },
   {
     "id": "Dub-Schedule", "version": "2.0.0",
@@ -906,7 +906,7 @@
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/Fancy%20Fonts/provider.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/1ba13d0530f226d2cc1cef4c2b67c0a50fc8c3c9353231419d4933473706a11c",
-    "timestamp": 1771870405562, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771870405562, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "fanfox", "version": "1.0.0",
@@ -1053,7 +1053,7 @@
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/KitsuSync/provider.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/48812b33d5a4deaec2caadee1c83adc29a2c73d6274315d0f5a5b49dd07b6914",
-    "timestamp": 1776299336355, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1776299336355, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "knaben", "version": "1.1.0",
@@ -1164,7 +1164,7 @@
     "payloadURI": "https://raw.githubusercontent.com/bruuhim/MAL-Button-Seanime/refs/heads/main/src/MAL.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/842d065c90dc2fa36de005436acc4b2a440b9f61b99dc4d8d3430c56d526c98a",
-    "timestamp": 1771867997959, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771867997959, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "mal-friend-stats", "version": "1.0.4",
@@ -1248,7 +1248,7 @@
     "payloadURI": "https://raw.githubusercontent.com/dot-fx/seanime-extensions/master/src/MangaDexSource/main.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/bdad53639e88d5ca370327ba4e56d871cb7aa1ce0afe5d11662e328dd4106655",
-    "timestamp": 1771872704692, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771872704692, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "mangadot", "version": "1.0.0",
@@ -1339,7 +1339,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Carloss616/seanime-extensions/main/src/custom-source/mangaupdates/code.js",
     "flags": "0/60", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/31262fa49d379e2494d68fd9312463bf1221bea5daf5dce9582cd505565b4dc0",
-    "lastWorkingVersion": "3.10.6", "timestamp": 1782780695133, "hadWorkingTag": true
+    "lastWorkingVersion": "3.10.6", "timestamp": 1782780695133, "hadWorkingTag": false
   },
   {
     "id": "mangaupdates-sync", "version": "1.2.4",
@@ -1478,7 +1478,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/MyDubList-Seanime/refs/heads/main/src/MyDubList.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/4f02b35a1477201dbebcdaca09f206d3d3a01b9af3e8131e737f4f18abca303b",
-    "timestamp": 1771865941910, "lastWorkingVersion": "3.10.6", "hadWorkingTag": true
+    "timestamp": 1771865941910, "lastWorkingVersion": "3.10.6", "hadWorkingTag": false
   },
   {
     "id": "mynimeku", "version": "1.4.1",
@@ -1520,14 +1520,14 @@
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/custom-source/nhentai/provider.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/a1a038dce0f2fccff6edd65685b1991544694cc0dcb57b0c42d62efa440dbb8c",
-    "timestamp": 1780283270031, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1780283270031, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "no-cap-ratings", "version": "1.0.0",
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/No%20Cap%20Ratings/provider.ts",
     "flags": "0/60", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/89dee05b029b9d1b34e1f96d60841e7b296abae2bdacdd399b8a18eec7b52099",
-    "lastWorkingVersion": "3.10.6", "timestamp": 1780752469518, "hadWorkingTag": true
+    "lastWorkingVersion": "3.10.6", "timestamp": 1780752469518, "hadWorkingTag": false
   },
   {
     "id": "nontonanime", "version": "1.1.0",
@@ -1541,7 +1541,7 @@
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/refs/heads/master/plugins/Notes/provider.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/bfec1fe79fb076e8303cca285c66ad529a4fb2921749945759eedafd1a565fc7",
-    "timestamp": 1771870097102, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771870097102, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "olympusbiblioteca", "version": "1.0.0",
@@ -1590,7 +1590,7 @@
     "payloadURI": "https://raw.githubusercontent.com/kRYstall9/Picked-For-You/refs/heads/main/src/provider.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/49a9a82f3fe050433e9a9dc278d7f0243e49cc69635ae3ca90952060e573dfe6",
-    "timestamp": 1771873076725, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771873076725, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "quick-access", "version": "1.0.6",
@@ -1743,7 +1743,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Crashdaemon/Seanime-SeaStats/main/seastats.ts", "flags": "0/60",
     "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/44fc86be75c5a147c4aa98e03bc748c1df2c5e149881d8fec159298c75c5141e",
-    "lastWorkingVersion": "3.10.6", "timestamp": 1781440448205, "hadWorkingTag": true
+    "lastWorkingVersion": "3.10.6", "timestamp": 1781440448205, "hadWorkingTag": false
   },
   {
     "id": "seasubs", "version": "0.15.4",
@@ -1764,7 +1764,7 @@
     "payloadURI": "https://raw.githubusercontent.com/RhythmParadox/SetWatched/refs/heads/master/setwatched.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/4715c987daf886ba2eead0c5960cb0df99da3bfdb8a458de7e0e93133b6e7e43",
-    "timestamp": 1771867749457, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771867749457, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "shademanga", "version": "1.2.0",
@@ -1827,14 +1827,14 @@
     "payloadURI": "https://raw.githubusercontent.com/Pal-droid/Seanime-Providers/main/src/plugins/effects/provider.js",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/474c41989889fa66e0b0470937130a78bef4b3b5cd30e83e58024f23f03ee647",
-    "timestamp": 1771868151983, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771868151983, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "SubsPlease-Provider", "version": "1.0.1",
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/SubsPleaseSeanime/refs/heads/main/src/SubsPlease.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/7c0e1249b8e1bed1e598ea1c375a034f845e7bae8b6bf84c7cf63d46621ee38b",
-    "timestamp": 1771871575979, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771871575979, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "sushiscan", "version": "1.0.0",
@@ -1862,7 +1862,7 @@
     "payloadURI": "https://raw.githubusercontent.com/dot-fx/seanime-extensions/master/src/TPB/main.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/8919651cebea8e15bcb3a6ee819a22752bbe3b09d0028e90e5f029c1f2bff334",
-    "timestamp": 1771869725912, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771869725912, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "thepiratebayv2", "version": "3.1.1",
@@ -1883,14 +1883,14 @@
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/Tokyotosho-Torrent-Provider-Seanime/main/src/tokyotosho/Tokyo-Toshokan.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/2fe753ac1429c33bfb8326936a2de568956f0be82b9df4388a2ec295bd7bc293",
-    "timestamp": 1771874048116, "lastWorkingVersion": "3.10.6", "hadWorkingTag": true
+    "timestamp": 1771874048116, "lastWorkingVersion": "3.10.6", "hadWorkingTag": false
   },
   {
     "id": "Tokyo-Toshokan-Raws-Provider", "version": "1.0.0",
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/Tokyotosho-Torrent-Provider-Seanime/main/src/tokyotosho-raw/Tokyo-Toshokan-Raw.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/ca18e5b2a7e93aefc6d13f2249e2e8e7a4f4975f5f4ec4d4a01ad3938cb020d2",
-    "lastWorkingVersion": "3.10.6", "timestamp": 1780942349509, "hadWorkingTag": true
+    "lastWorkingVersion": "3.10.6", "timestamp": 1780942349509, "hadWorkingTag": false
   },
   {
     "id": "tomato", "version": "1.0.0",
@@ -1932,7 +1932,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Jhoorodre/seanime-provider/master/src/torrentclaw/torrentclaw-provider.ts",
     "flags": "0/60", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/36c8d0a5edbeb857924e8cec76ad37179241a16642cb2948d56ac09c76ceecbc",
-    "lastWorkingVersion": "3.10.6", "timestamp": 1781527105129, "hadWorkingTag": true
+    "lastWorkingVersion": "3.10.6", "timestamp": 1781527105129, "hadWorkingTag": false
   },
   {
     "id": "torrentio", "version": "0.1.2",
@@ -1988,7 +1988,7 @@
     "payloadURI": "https://raw.githubusercontent.com/nnotwen/n-seanime-extensions/master/plugins/Untracked/provider.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/64590e62a5a2f79fcb9be2a9a3a42cee0945c7f933403f3361dc4005b7547662",
-    "timestamp": 1771865660365, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771865660365, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "vault", "version": "2.0.2",
@@ -2023,21 +2023,21 @@
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/Watch-Next-Seanime/refs/heads/main/src/Watch-Next.ts",
     "flags": "0/61", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/b6e3eff0ab73856a374593f4fbec717692cd463e19c350c35e97a9a1c928964b",
-    "timestamp": 1771872968689, "lastWorkingVersion": "3.10.6", "hadWorkingTag": true
+    "timestamp": 1771872968689, "lastWorkingVersion": "3.10.6", "hadWorkingTag": false
   },
   {
     "id": "Watch-Next-Kolex06-Version", "version": "1.0.7",
     "payloadURI": "https://raw.githubusercontent.com/Kolex06/Seanime-Stuff/refs/heads/main/plugins/WatchNextKolex06Version/provider.ts",
     "flags": "0/59", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/c2e31cf17437008c9c436256b025813c6a4343b0f0a611f0735459ec055fc87e",
-    "lastWorkingVersion": "3.10.6", "timestamp": 1782261760836, "hadWorkingTag": true
+    "lastWorkingVersion": "3.10.6", "timestamp": 1782261760836, "hadWorkingTag": false
   },
   {
     "id": "watch-order", "version": "1.0.0",
     "payloadURI": "https://raw.githubusercontent.com/Bas1874/Watch-Order-Seanime/refs/heads/main/src/Watch-Order.ts",
     "flags": "0/62", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/7a0bcec9a8677ce1e3ca3bad83fec8c0d8daa3a704a01b39bb8fc099051ec894",
-    "timestamp": 1771870851904, "hadWorkingTag": true, "lastWorkingVersion": "3.10.6"
+    "timestamp": 1771870851904, "hadWorkingTag": false, "lastWorkingVersion": "3.10.6"
   },
   {
     "id": "weebdex", "version": "1.0.2",
