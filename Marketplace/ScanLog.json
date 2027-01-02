@@ -788,7 +788,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Kaktusmann/seanime-extension/refs/heads/main/src/DebridToggle/main.ts",
     "flags": "0/59", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/8a4e4906958a0aaa62118d45b0e5c740a04718cf32f7ffff481ce1fe2d701d5c",
-    "lastWorkingVersion": "3.10.6", "timestamp": 1783095660692, "hadWorkingTag": true
+    "lastWorkingVersion": "3.10.6", "timestamp": 1783095660692, "hadWorkingTag": false
   },
   {
     "id": "delete-watched-episodes", "version": "1.1.0",
