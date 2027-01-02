@@ -1075,7 +1075,7 @@
     "permalink": "https://www.virustotal.com/gui/file/19a828c035da80800d66db520a12a74956eddb3b8a1128c5d2dfc3928211ef34",
     "workingTag": true, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359183147123867881","1359183296591823124","1360636715643179231"], "scannedOnVersion": "3.10.6",
-    "lastWorkingVersion": "3.10.6", "stars": 0, "threadId": "1588641720374137044",
+    "lastWorkingVersion": "3.10.6", "stars": 1, "threadId": "1588641720374137044",
     "addedAt": "2027-01-01T19:35:01.673Z", "updatedAt": "2027-01-01T23:22:17.729Z"
   },
   {
