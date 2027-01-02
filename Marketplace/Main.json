@@ -1336,7 +1336,7 @@
     "payloadURI": "https://raw.githubusercontent.com/Kaktusmann/seanime-extension/refs/heads/main/src/DebridToggle/main.ts",
     "website": "", "flags": "0/59", "flaggedBy": [],
     "permalink": "https://www.virustotal.com/gui/file/8a4e4906958a0aaa62118d45b0e5c740a04718cf32f7ffff481ce1fe2d701d5c",
-    "workingTag": true, "brokenTag": false, "deprecatedTag": false,
+    "workingTag": false, "brokenTag": false, "deprecatedTag": false,
     "tags": ["1359259306087940146","1359183394512048148"], "scannedOnVersion": "3.10.6",
     "lastWorkingVersion": "3.10.6", "stars": 6, "threadId": "1461773447746158603",
     "addedAt": "2026-01-16T17:25:48.380Z", "updatedAt": "2026-07-03T16:21:00.916Z"
